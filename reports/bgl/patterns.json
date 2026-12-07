@@ -1,0 +1,654 @@
+{
+  "n_templates": 105,
+  "engine": "Drain3 (sim_th=0.5, depth=4)",
+  "grouping_accuracy": 0.978,
+  "top": [
+    {
+      "template_id": "D5",
+      "template_str": "generating core.<NUM>",
+      "count": 721,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 11
+    },
+    {
+      "template_id": "D69",
+      "template_str": "iar <*> dear <*>",
+      "count": 208,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 1282
+    },
+    {
+      "template_id": "D55",
+      "template_str": "<NUM> floating point alignment exceptions",
+      "count": 121,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 1032
+    },
+    {
+      "template_id": "D2",
+      "template_str": "<NUM> double-hummer alignment exceptions",
+      "count": 109,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 4
+    },
+    {
+      "template_id": "D3",
+      "template_str": "CE sym <NUM>, at <HEX>, mask <HEX>",
+      "count": 92,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 7
+    },
+    {
+      "template_id": "D93",
+      "template_str": "<NUM> total interrupts. <NUM> critical input interrupts. <NUM> microseconds total spent on critical input interrupts, <NUM> microseconds max time in a critical input interrupt.",
+      "count": 71,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 1809
+    },
+    {
+      "template_id": "D10",
+      "template_str": "data TLB error interrupt",
+      "count": 60,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 103
+    },
+    {
+      "template_id": "D92",
+      "template_str": "<NUM> microseconds spent in the rbs signal handler during <NUM> calls. <NUM> microseconds was the maximum time for a single instance of a correctable ddr.",
+      "count": 51,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 1806
+    },
+    {
+      "template_id": "D1",
+      "template_str": "instruction cache parity error corrected",
+      "count": 42,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 0
+    },
+    {
+      "template_id": "D60",
+      "template_str": "idoproxydb hit ASSERT condition: ASSERT expression=<NUM> Source file=idotransportmgr.cpp Source line=<NUM> Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)",
+      "count": 35,
+      "services": "MMCS",
+      "error_share": 1.0,
+      "example_log_id": 1207
+    },
+    {
+      "template_id": "D68",
+      "template_str": "ciod: generated <NUM> core files for program <*>",
+      "count": 30,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 1263
+    },
+    {
+      "template_id": "D12",
+      "template_str": "data storage interrupt",
+      "count": 30,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 165
+    },
+    {
+      "template_id": "D43",
+      "template_str": "ciod: Error loading <*> invalid or missing program image, No such file or directory",
+      "count": 21,
+      "services": "APP",
+      "error_share": 1.0,
+      "example_log_id": 361
+    },
+    {
+      "template_id": "D16",
+      "template_str": "program interrupt: <*> <*>",
+      "count": 21,
+      "services": "KERNEL",
+      "error_share": 0.6190476190476191,
+      "example_log_id": 208
+    },
+    {
+      "template_id": "D13",
+      "template_str": "instruction address: <HEX>",
+      "count": 21,
+      "services": "KERNEL",
+      "error_share": 0.9523809523809523,
+      "example_log_id": 173
+    }
+  ],
+  "rare": [
+    {
+      "template_id": "D39",
+      "template_str": "debug wait enable.................<NUM>",
+      "count": 2,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 298
+    },
+    {
+      "template_id": "D19",
+      "template_str": "store operation.............................<NUM>",
+      "count": 2,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 249
+    },
+    {
+      "template_id": "D24",
+      "template_str": "machine check enable..............<NUM>",
+      "count": 2,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 260
+    },
+    {
+      "template_id": "D85",
+      "template_str": "Lustre mount FAILED : <*> : block_id : location",
+      "count": 2,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 1767
+    },
+    {
+      "template_id": "D91",
+      "template_str": "<NUM> tree receiver <NUM> in re-synch state event(s) (dcr <HEX>) detected over <NUM> seconds",
+      "count": 2,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 1798
+    },
+    {
+      "template_id": "D87",
+      "template_str": "ciod: Error reading message prefix on CioStream socket to <IP>, Connection timed out",
+      "count": 2,
+      "services": "APP",
+      "error_share": 1.0,
+      "example_log_id": 1777
+    },
+    {
+      "template_id": "D51",
+      "template_str": "ciod: <*> <*> <NUM> <*> <*> <*> <*> at line <NUM> of node map file <PATH>",
+      "count": 2,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 621
+    },
+    {
+      "template_id": "D52",
+      "template_str": "rts panic! - stopping execution",
+      "count": 2,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 822
+    },
+    {
+      "template_id": "D49",
+      "template_str": "ciod: Missing or invalid fields on line <NUM> of node map file <PATH>",
+      "count": 2,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 596
+    },
+    {
+      "template_id": "D70",
+      "template_str": "NFS Mount failed on <*> slept <NUM> seconds, retrying (<NUM>)",
+      "count": 2,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 1370
+    },
+    {
+      "template_id": "D76",
+      "template_str": "critical input interrupt (unit=<HEX> bit=<HEX>): warning for torus <*> wire",
+      "count": 2,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 1468
+    },
+    {
+      "template_id": "D74",
+      "template_str": "suppressing further interrupts of same type",
+      "count": 2,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 1399
+    },
+    {
+      "template_id": "D83",
+      "template_str": "<NUM> torus sender z- retransmission error(s) (dcr <HEX>) detected and corrected over <NUM> seconds",
+      "count": 2,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 1759
+    },
+    {
+      "template_id": "D27",
+      "template_str": "byte ordering exception.....................<NUM>",
+      "count": 2,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 266
+    },
+    {
+      "template_id": "D6",
+      "template_str": "force load/store alignment...............<NUM>",
+      "count": 2,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 31
+    },
+    {
+      "template_id": "D40",
+      "template_str": "instruction address space.........<NUM>",
+      "count": 1,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 300
+    },
+    {
+      "template_id": "D36",
+      "template_str": "special purpose registers:",
+      "count": 1,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 293
+    },
+    {
+      "template_id": "D38",
+      "template_str": "rts internal error",
+      "count": 1,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 295
+    },
+    {
+      "template_id": "D35",
+      "template_str": "critical input interrupt enable...<NUM>",
+      "count": 1,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 289
+    },
+    {
+      "template_id": "D34",
+      "template_str": "wait state enable.................<NUM>",
+      "count": 1,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 288
+    },
+    {
+      "template_id": "D30",
+      "template_str": "program interrupt: fp cr update.............<NUM>",
+      "count": 1,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 273
+    },
+    {
+      "template_id": "D37",
+      "template_str": "lr:<HEX> cr:<NUM> xer:<NUM> ctr:<NUM>",
+      "count": 1,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 294
+    },
+    {
+      "template_id": "D103",
+      "template_str": "ciod: Error loading <PATH>: program image too big, <NUM> > <NUM>",
+      "count": 1,
+      "services": "APP",
+      "error_share": 1.0,
+      "example_log_id": 1988
+    },
+    {
+      "template_id": "D100",
+      "template_str": "size of scratchpad portion of L3.........<NUM> (<NUM>M)",
+      "count": 1,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 1950
+    },
+    {
+      "template_id": "D101",
+      "template_str": "ciod: LOGIN chdir(<PATH>) failed: Input/output error",
+      "count": 1,
+      "services": "APP",
+      "error_share": 1.0,
+      "example_log_id": 1972
+    }
+  ],
+  "new": [
+    {
+      "template_id": "D54",
+      "template_str": "rts: kernel terminated for reason <NUM>rts: bad message header: invalid cpu, type=<NUM>, cpu=<NUM>, index=<NUM>, total=<NUM>",
+      "count": 1,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 1029,
+      "first_seen": "2005-07-18 22:53:26+00:00"
+    },
+    {
+      "template_id": "D55",
+      "template_str": "<NUM> floating point alignment exceptions",
+      "count": 121,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 1032,
+      "first_seen": "2005-07-20 23:01:09+00:00"
+    },
+    {
+      "template_id": "D56",
+      "template_str": "New ido chip inserted into the database: <*> ip=<IP> v=<NUM> t=<NUM>",
+      "count": 3,
+      "services": "DISCOVERY",
+      "error_share": 0.0,
+      "example_log_id": 1199,
+      "first_seen": "2005-08-02 22:27:18+00:00"
+    },
+    {
+      "template_id": "D57",
+      "template_str": "NodeCard is not fully functional",
+      "count": 1,
+      "services": "HARDWARE",
+      "error_share": 1.0,
+      "example_log_id": 1201,
+      "first_seen": "2005-08-02 23:39:14+00:00"
+    },
+    {
+      "template_id": "D58",
+      "template_str": "Node card status: ALERT <NUM>, ALERT <NUM>, ALERT <NUM>, ALERT <NUM> is (are) active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is not asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD is asserted. PGOOD error latch is clear. MPGOOD is OK. MPGOOD error latch is clear. The <NUM> volt rail is OK. The <NUM> volt rail is OK.",
+      "count": 1,
+      "services": "DISCOVERY",
+      "error_share": 1.0,
+      "example_log_id": 1202,
+      "first_seen": "2005-08-03 00:58:07+00:00"
+    },
+    {
+      "template_id": "D59",
+      "template_str": "Node card VPD check: <*> node in processor card slot <*> do not match. VPD ecid <*> found <*>",
+      "count": 9,
+      "services": "DISCOVERY",
+      "error_share": 0.0,
+      "example_log_id": 1203,
+      "first_seen": "2005-08-03 00:58:13+00:00"
+    },
+    {
+      "template_id": "D60",
+      "template_str": "idoproxydb hit ASSERT condition: ASSERT expression=<NUM> Source file=idotransportmgr.cpp Source line=<NUM> Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)",
+      "count": 35,
+      "services": "MMCS",
+      "error_share": 1.0,
+      "example_log_id": 1207,
+      "first_seen": "2005-08-03 23:11:02+00:00"
+    },
+    {
+      "template_id": "D61",
+      "template_str": "Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD IS NOT ASSERTED. PGOOD ERROR LATCH IS ACTIVE. MPGOOD IS NOT OK. MPGOOD ERROR LATCH IS ACTIVE. The <NUM> volt rail is OK. The <NUM> volt rail is OK.",
+      "count": 5,
+      "services": "DISCOVERY",
+      "error_share": 1.0,
+      "example_log_id": 1216,
+      "first_seen": "2005-08-04 17:27:46+00:00"
+    },
+    {
+      "template_id": "D62",
+      "template_str": "PrepareForService shutting down NodeCard(mLctn(<NODE>), mCardSernum(<HEX>), mLp(FF:F2:<NUM>F:<NUM>:CF:<NUM>F:<NUM>:<NUM>D:<NUM>:E9:<NUM>:F0), mIp(<IP>), mType(<NUM>)) as part of Service Action <NUM>",
+      "count": 1,
+      "services": "HARDWARE",
+      "error_share": 0.0,
+      "example_log_id": 1223,
+      "first_seen": "2005-08-05 17:23:13+00:00"
+    },
+    {
+      "template_id": "D63",
+      "template_str": "rts tree/torus link training failed: wanted: B C X+ X- Y+ Y- Z+ Z- got: B C X- Y- Z+ Z-",
+      "count": 1,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 1231,
+      "first_seen": "2005-08-09 19:09:32+00:00"
+    },
+    {
+      "template_id": "D64",
+      "template_str": "<NUM> tree receiver <NUM> in re-synch state event(s) (dcr <HEX>) detected",
+      "count": 3,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 1233,
+      "first_seen": "2005-08-10 05:38:06+00:00"
+    },
+    {
+      "template_id": "D65",
+      "template_str": "ciod: Error loading <PATH>: invalid or missing program image, Exec format error",
+      "count": 17,
+      "services": "APP",
+      "error_share": 1.0,
+      "example_log_id": 1238,
+      "first_seen": "2005-08-13 06:25:12+00:00"
+    },
+    {
+      "template_id": "D66",
+      "template_str": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to <IP>: Link has been severed",
+      "count": 9,
+      "services": "APP",
+      "error_share": 1.0,
+      "example_log_id": 1256,
+      "first_seen": "2005-08-15 02:02:39+00:00"
+    },
+    {
+      "template_id": "D67",
+      "template_str": "rts: kernel terminated for reason <NUM>",
+      "count": 6,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 1258,
+      "first_seen": "2005-08-16 04:45:19+00:00"
+    },
+    {
+      "template_id": "D68",
+      "template_str": "ciod: generated <NUM> core files for program <*>",
+      "count": 30,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 1263,
+      "first_seen": "2005-08-18 19:42:59+00:00"
+    },
+    {
+      "template_id": "D69",
+      "template_str": "iar <*> dear <*>",
+      "count": 208,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 1282,
+      "first_seen": "2005-08-26 18:47:33+00:00"
+    },
+    {
+      "template_id": "D70",
+      "template_str": "NFS Mount failed on <*> slept <NUM> seconds, retrying (<NUM>)",
+      "count": 2,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 1370,
+      "first_seen": "2005-08-28 10:35:58+00:00"
+    },
+    {
+      "template_id": "D71",
+      "template_str": "Lustre mount FAILED : <*> : point <PATH>",
+      "count": 9,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 1376,
+      "first_seen": "2005-09-01 05:29:53+00:00"
+    },
+    {
+      "template_id": "D72",
+      "template_str": "ciod: pollControlDescriptors: Detected the debugger died.",
+      "count": 3,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 1392,
+      "first_seen": "2005-09-08 20:38:11+00:00"
+    },
+    {
+      "template_id": "D73",
+      "template_str": "ciod: In packet from node <NUM> (<NODE>-Nf-C:J03-U11), message code <NUM> is not <NUM> or <NUM> (softheader=<HEX> <NUM> <NUM> <NUM>)",
+      "count": 1,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 1393,
+      "first_seen": "2005-09-08 20:38:26+00:00"
+    },
+    {
+      "template_id": "D74",
+      "template_str": "suppressing further interrupts of same type",
+      "count": 2,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 1399,
+      "first_seen": "2005-09-12 12:03:49+00:00"
+    },
+    {
+      "template_id": "D75",
+      "template_str": "rts: bad message header: expecting type <NUM> instead of type <NUM> (softheader=<HEX> <HEX> <NUM> <NUM>) PSR0=<HEX> PSR1=<NUM> PRXF=<NUM> PIXF=<NUM>",
+      "count": 1,
+      "services": "KERNEL",
+      "error_share": 1.0,
+      "example_log_id": 1447,
+      "first_seen": "2005-09-21 01:01:56+00:00"
+    },
+    {
+      "template_id": "D76",
+      "template_str": "critical input interrupt (unit=<HEX> bit=<HEX>): warning for torus <*> wire",
+      "count": 2,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 1468,
+      "first_seen": "2005-09-29 21:02:35+00:00"
+    },
+    {
+      "template_id": "D77",
+      "template_str": "ciod: Error loading <PATH>: invalid or missing program image, Permission denied",
+      "count": 19,
+      "services": "APP",
+      "error_share": 1.0,
+      "example_log_id": 1473,
+      "first_seen": "2005-10-01 12:38:37+00:00"
+    },
+    {
+      "template_id": "D78",
+      "template_str": "data cache search parity error detected. attempting to correct",
+      "count": 6,
+      "services": "KERNEL",
+      "error_share": 0.0,
+      "example_log_id": 1502,
+      "first_seen": "2005-10-17 12:02:27+00:00"
+    }
+  ],
+  "bursts": [
+    {
+      "template_id": "D5",
+      "hour": "2005-07-10 04:00:00+00:00",
+      "count": 44,
+      "typical_per_hour": 4.0
+    },
+    {
+      "template_id": "D5",
+      "hour": "2005-07-14 03:00:00+00:00",
+      "count": 39,
+      "typical_per_hour": 4.0
+    },
+    {
+      "template_id": "D69",
+      "hour": "2005-11-03 23:00:00+00:00",
+      "count": 38,
+      "typical_per_hour": 5.5
+    },
+    {
+      "template_id": "D5",
+      "hour": "2005-07-09 18:00:00+00:00",
+      "count": 35,
+      "typical_per_hour": 4.0
+    },
+    {
+      "template_id": "D5",
+      "hour": "2005-07-16 06:00:00+00:00",
+      "count": 33,
+      "typical_per_hour": 4.0
+    },
+    {
+      "template_id": "D55",
+      "hour": "2005-07-20 23:00:00+00:00",
+      "count": 31,
+      "typical_per_hour": 3.5
+    },
+    {
+      "template_id": "D69",
+      "hour": "2005-08-26 19:00:00+00:00",
+      "count": 31,
+      "typical_per_hour": 5.5
+    },
+    {
+      "template_id": "D55",
+      "hour": "2005-07-24 00:00:00+00:00",
+      "count": 28,
+      "typical_per_hour": 3.5
+    },
+    {
+      "template_id": "D5",
+      "hour": "2005-07-09 20:00:00+00:00",
+      "count": 27,
+      "typical_per_hour": 4.0
+    },
+    {
+      "template_id": "D5",
+      "hour": "2005-07-17 11:00:00+00:00",
+      "count": 26,
+      "typical_per_hour": 4.0
+    },
+    {
+      "template_id": "D5",
+      "hour": "2005-07-27 02:00:00+00:00",
+      "count": 25,
+      "typical_per_hour": 4.0
+    },
+    {
+      "template_id": "D5",
+      "hour": "2005-07-09 19:00:00+00:00",
+      "count": 22,
+      "typical_per_hour": 4.0
+    },
+    {
+      "template_id": "D5",
+      "hour": "2005-07-01 11:00:00+00:00",
+      "count": 21,
+      "typical_per_hour": 4.0
+    },
+    {
+      "template_id": "D2",
+      "hour": "2005-08-28 09:00:00+00:00",
+      "count": 19,
+      "typical_per_hour": 3.0
+    },
+    {
+      "template_id": "D2",
+      "hour": "2005-07-01 23:00:00+00:00",
+      "count": 16,
+      "typical_per_hour": 3.0
+    },
+    {
+      "template_id": "D16",
+      "hour": "2005-06-14 17:00:00+00:00",
+      "count": 11,
+      "typical_per_hour": 2.0
+    }
+  ]
+}

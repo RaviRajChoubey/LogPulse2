@@ -1,0 +1,26 @@
+{
+  "normal": {
+    "lines": "498-797",
+    "records": 300,
+    "errors": 2,
+    "labelled_alerts": 0,
+    "start": "2005-07-01 00:30:46+00:00",
+    "end": "2005-07-10 04:30:40+00:00"
+  },
+  "error_heavy": {
+    "lines": "73-372",
+    "records": 300,
+    "errors": 208,
+    "labelled_alerts": 92,
+    "start": "2005-06-07 13:06:09+00:00",
+    "end": "2005-06-22 01:07:34+00:00"
+  },
+  "high_volume": {
+    "lines": "644-943",
+    "records": 300,
+    "errors": 3,
+    "labelled_alerts": 2,
+    "start": "2005-07-09 17:50:29+00:00",
+    "end": "2005-07-14 04:07:02+00:00"
+  }
+}

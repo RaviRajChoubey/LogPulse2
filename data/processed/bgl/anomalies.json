@@ -1,0 +1,4672 @@
+[
+  {
+    "anomaly_id": "A-01",
+    "service": "KERNEL",
+    "window_start": "2005-06-12T00:00:00+00:00",
+    "window_end": "2005-06-12T07:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 100.0,
+    "severity": "High",
+    "score_breakdown": {
+      "independent_detectors": 36,
+      "metrics_affected": 20,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 12,
+      "warn_error_volume": 6.0,
+      "confirmed_alert_lines": 30
+    },
+    "summary": "Error spike on KERNEL between Jun 12 00:00 and 07:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; errors / bucket 0.00 \u2192 15; log volume 0.00 \u2192 15. Confirmed by 60 alert line(s).",
+    "evidence_log_ids": [
+      110,
+      109,
+      108,
+      107,
+      111,
+      112,
+      113,
+      114,
+      118,
+      117,
+      116,
+      115,
+      123,
+      124,
+      125,
+      126,
+      119,
+      120,
+      121,
+      122,
+      127,
+      128,
+      129,
+      130,
+      134,
+      133,
+      132,
+      131,
+      155,
+      156,
+      149,
+      150,
+      135,
+      136,
+      138,
+      140,
+      145,
+      141,
+      142,
+      143,
+      146,
+      144,
+      148,
+      147,
+      159,
+      160,
+      157,
+      158,
+      151,
+      152
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "errors": {
+        "baseline": 0.0,
+        "observed": 15.0,
+        "delta": 15.0
+      },
+      "logs": {
+        "baseline": 0.0,
+        "observed": 15.0,
+        "delta": 15.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8426,
+        "delta": 0.4305
+      }
+    },
+    "detectors": [
+      "iforest",
+      "threshold",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 60
+  },
+  {
+    "anomaly_id": "A-02",
+    "service": "KERNEL",
+    "window_start": "2005-06-14T16:00:00+00:00",
+    "window_end": "2005-06-14T19:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 100.0,
+    "severity": "High",
+    "score_breakdown": {
+      "independent_detectors": 36,
+      "metrics_affected": 20,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 6,
+      "warn_error_volume": 10,
+      "confirmed_alert_lines": 30
+    },
+    "summary": "Error spike on KERNEL between Jun 14 16:00 and 19:00 UTC. Evidence: errors / bucket 0.00 \u2192 57; log volume 0.00 \u2192 57; error rate 0.0% \u2192 100.0%. Confirmed by 22 alert line(s).",
+    "evidence_log_ids": [
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      201,
+      209,
+      210,
+      211,
+      212,
+      213,
+      215,
+      217,
+      219,
+      222,
+      225,
+      226,
+      227,
+      228,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      214,
+      216,
+      218,
+      220,
+      221,
+      223,
+      224,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "errors": {
+        "baseline": 0.0,
+        "observed": 57.0,
+        "delta": 57.0
+      },
+      "logs": {
+        "baseline": 0.0,
+        "observed": 57.0,
+        "delta": 57.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8613,
+        "delta": 0.4493
+      }
+    },
+    "detectors": [
+      "iforest",
+      "threshold",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 22
+  },
+  {
+    "anomaly_id": "A-03",
+    "service": "KERNEL",
+    "window_start": "2005-06-14T00:00:00+00:00",
+    "window_end": "2005-06-14T01:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 100.0,
+    "severity": "High",
+    "score_breakdown": {
+      "independent_detectors": 36,
+      "metrics_affected": 20,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 1.5,
+      "confirmed_alert_lines": 24
+    },
+    "summary": "Error spike on KERNEL between Jun 14 00:00 and 01:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; errors / bucket 0.00 \u2192 15; log volume 0.00 \u2192 15. Confirmed by 8 alert line(s).",
+    "evidence_log_ids": [
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "errors": {
+        "baseline": 0.0,
+        "observed": 15.0,
+        "delta": 15.0
+      },
+      "logs": {
+        "baseline": 0.0,
+        "observed": 15.0,
+        "delta": 15.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8426,
+        "delta": 0.4305
+      }
+    },
+    "detectors": [
+      "iforest",
+      "threshold",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 8
+  },
+  {
+    "anomaly_id": "A-04",
+    "service": "APP",
+    "window_start": "2005-11-21T19:00:00+00:00",
+    "window_end": "2005-11-21T23:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 100.0,
+    "severity": "High",
+    "score_breakdown": {
+      "independent_detectors": 36,
+      "metrics_affected": 15,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 6,
+      "warn_error_volume": 0.6,
+      "confirmed_alert_lines": 18
+    },
+    "summary": "Error spike on APP between Nov 21 19:00 and 23:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.46 \u2192 0.84; new WARN/ERROR templates 0.00 \u2192 1.00. Confirmed by 6 alert line(s).",
+    "evidence_log_ids": [
+      1777,
+      1783,
+      1778,
+      1780,
+      1782,
+      1784
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4636,
+        "observed": 0.8402,
+        "delta": 0.3766
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "iforest",
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 6
+  },
+  {
+    "anomaly_id": "A-05",
+    "service": "DISCOVERY",
+    "window_start": "2005-08-04T17:00:00+00:00",
+    "window_end": "2005-08-04T23:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 85.4,
+    "severity": "High",
+    "score_breakdown": {
+      "independent_detectors": 36,
+      "metrics_affected": 15,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 6,
+      "warn_error_volume": 0.4,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on DISCOVERY between Aug 04 17:00 and 23:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.47 \u2192 0.72; new WARN/ERROR templates 0.00 \u2192 1.00. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1218,
+      1216,
+      1219,
+      1217
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4704,
+        "observed": 0.7155,
+        "delta": 0.245
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "iforest",
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-06",
+    "service": "KERNEL",
+    "window_start": "2005-07-11T21:00:00+00:00",
+    "window_end": "2005-07-11T22:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 84.2,
+    "severity": "High",
+    "score_breakdown": {
+      "independent_detectors": 36,
+      "metrics_affected": 15,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.2,
+      "confirmed_alert_lines": 6
+    },
+    "summary": "Error spike on KERNEL between Jul 11 21:00 and 22:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.41 \u2192 0.81; new WARN/ERROR templates 0.00 \u2192 1.00. Confirmed by 2 alert line(s).",
+    "evidence_log_ids": [
+      822,
+      823
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8118,
+        "delta": 0.3998
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "iforest",
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 2
+  },
+  {
+    "anomaly_id": "A-07",
+    "service": "KERNEL",
+    "window_start": "2005-08-16T04:00:00+00:00",
+    "window_end": "2005-08-16T05:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 84.2,
+    "severity": "High",
+    "score_breakdown": {
+      "independent_detectors": 36,
+      "metrics_affected": 15,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.2,
+      "confirmed_alert_lines": 6
+    },
+    "summary": "Error spike on KERNEL between Aug 16 04:00 and 05:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.41 \u2192 0.81; new WARN/ERROR templates 0.00 \u2192 1.00. Confirmed by 2 alert line(s).",
+    "evidence_log_ids": [
+      1258,
+      1259
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8118,
+        "delta": 0.3998
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "iforest",
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 2
+  },
+  {
+    "anomaly_id": "A-08",
+    "service": "KERNEL",
+    "window_start": "2005-09-01T05:00:00+00:00",
+    "window_end": "2005-09-01T06:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 84.2,
+    "severity": "High",
+    "score_breakdown": {
+      "independent_detectors": 36,
+      "metrics_affected": 15,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.2,
+      "confirmed_alert_lines": 6
+    },
+    "summary": "Error spike on KERNEL between Sep 01 05:00 and 06:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.41 \u2192 0.81; new WARN/ERROR templates 0.00 \u2192 1.00. Confirmed by 2 alert line(s).",
+    "evidence_log_ids": [
+      1376,
+      1377
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8118,
+        "delta": 0.3998
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "iforest",
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 2
+  },
+  {
+    "anomaly_id": "A-09",
+    "service": "KERNEL",
+    "window_start": "2005-11-21T12:00:00+00:00",
+    "window_end": "2005-11-21T15:00:00+00:00",
+    "anomaly_type": "Timeout burst",
+    "is_benign_noise": false,
+    "severity_score": 83.5,
+    "severity": "High",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 15,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 4,
+      "warn_error_volume": 0.5,
+      "confirmed_alert_lines": 15
+    },
+    "summary": "Timeout burst on KERNEL between Nov 21 12:00 and 15:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; timeouts / bucket 0.00 \u2192 4.00; new WARN/ERROR templates 0.00 \u2192 1.00. Confirmed by 5 alert line(s).",
+    "evidence_log_ids": [
+      1767,
+      1772,
+      1771,
+      1770,
+      1769
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "timeouts": {
+        "baseline": 0.0,
+        "observed": 4.0,
+        "delta": 4.0
+      }
+    },
+    "detectors": [
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 5
+  },
+  {
+    "anomaly_id": "A-10",
+    "service": "HARDWARE",
+    "window_start": "2005-08-02T23:00:00+00:00",
+    "window_end": "2005-08-03T00:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 81.1,
+    "severity": "High",
+    "score_breakdown": {
+      "independent_detectors": 36,
+      "metrics_affected": 15,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on HARDWARE between Aug 02 23:00 and 00:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; new WARN/ERROR templates 0.00 \u2192 1.00; IsolationForest score 0.50 \u2192 0.52. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1201
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4952,
+        "observed": 0.5196,
+        "delta": 0.0244
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "iforest",
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-11",
+    "service": "KERNEL",
+    "window_start": "2005-09-02T19:00:00+00:00",
+    "window_end": "2005-09-02T21:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 72.3,
+    "severity": "High",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 4,
+      "warn_error_volume": 0.3,
+      "confirmed_alert_lines": 9
+    },
+    "summary": "Error spike on KERNEL between Sep 02 19:00 and 21:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.41 \u2192 0.81. Confirmed by 3 alert line(s).",
+    "evidence_log_ids": [
+      1380,
+      1381,
+      1382
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8118,
+        "delta": 0.3998
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 3
+  },
+  {
+    "anomaly_id": "A-12",
+    "service": "KERNEL",
+    "window_start": "2005-11-15T02:00:00+00:00",
+    "window_end": "2005-11-15T03:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 70.3,
+    "severity": "High",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.3,
+      "confirmed_alert_lines": 9
+    },
+    "summary": "Error spike on KERNEL between Nov 15 02:00 and 03:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.41 \u2192 0.82. Confirmed by 3 alert line(s).",
+    "evidence_log_ids": [
+      1748,
+      1749,
+      1747
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8152,
+        "delta": 0.4031
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 3
+  },
+  {
+    "anomaly_id": "A-13",
+    "service": "DISCOVERY",
+    "window_start": "2005-08-09T17:00:00+00:00",
+    "window_end": "2005-08-09T19:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 69.6,
+    "severity": "High",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 4,
+      "warn_error_volume": 0.6,
+      "confirmed_alert_lines": 6
+    },
+    "summary": "Error spike on DISCOVERY between Aug 09 17:00 and 19:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.47 \u2192 0.73. Confirmed by 2 alert line(s).",
+    "evidence_log_ids": [
+      1227,
+      1229,
+      1225,
+      1226,
+      1228,
+      1230
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4704,
+        "observed": 0.7309,
+        "delta": 0.2605
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 2
+  },
+  {
+    "anomaly_id": "A-14",
+    "service": "KERNEL",
+    "window_start": "2005-08-28T09:00:00+00:00",
+    "window_end": "2005-08-28T11:00:00+00:00",
+    "anomaly_type": "Log volume change (possible outage)",
+    "is_benign_noise": false,
+    "severity_score": 69.2,
+    "severity": "High",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 4,
+      "warn_error_volume": 0.2,
+      "confirmed_alert_lines": 6
+    },
+    "summary": "Log volume change (possible outage) on KERNEL between Aug 28 09:00 and 11:00 UTC. Evidence: log volume 0.00 \u2192 23; IsolationForest score 0.41 \u2192 0.78. Confirmed by 2 alert line(s).",
+    "evidence_log_ids": [
+      1370,
+      1371
+    ],
+    "metric_delta": {
+      "logs": {
+        "baseline": 0.0,
+        "observed": 23.0,
+        "delta": 23.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.7841,
+        "delta": 0.372
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 2
+  },
+  {
+    "anomaly_id": "A-15",
+    "service": "KERNEL",
+    "window_start": "2005-10-28T19:00:00+00:00",
+    "window_end": "2005-10-28T21:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 69.2,
+    "severity": "High",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 4,
+      "warn_error_volume": 0.2,
+      "confirmed_alert_lines": 6
+    },
+    "summary": "Error spike on KERNEL between Oct 28 19:00 and 21:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; new WARN/ERROR templates 0.00 \u2192 1.00. Confirmed by 2 alert line(s).",
+    "evidence_log_ids": [
+      1520,
+      1519
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 2
+  },
+  {
+    "anomaly_id": "A-16",
+    "service": "APP",
+    "window_start": "2005-09-12T15:00:00+00:00",
+    "window_end": "2005-09-12T16:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 67.2,
+    "severity": "High",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.2,
+      "confirmed_alert_lines": 6
+    },
+    "summary": "Error spike on APP between Sep 12 15:00 and 16:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.46 \u2192 0.83. Confirmed by 2 alert line(s).",
+    "evidence_log_ids": [
+      1400,
+      1401
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4636,
+        "observed": 0.8309,
+        "delta": 0.3673
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 2
+  },
+  {
+    "anomaly_id": "A-17",
+    "service": "APP",
+    "window_start": "2005-12-13T17:00:00+00:00",
+    "window_end": "2005-12-13T18:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 67.2,
+    "severity": "High",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.2,
+      "confirmed_alert_lines": 6
+    },
+    "summary": "Error spike on APP between Dec 13 17:00 and 18:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.46 \u2192 0.83. Confirmed by 2 alert line(s).",
+    "evidence_log_ids": [
+      1973,
+      1974
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4636,
+        "observed": 0.8309,
+        "delta": 0.3673
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 2
+  },
+  {
+    "anomaly_id": "A-18",
+    "service": "APP",
+    "window_start": "2005-12-15T07:00:00+00:00",
+    "window_end": "2005-12-15T08:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 67.2,
+    "severity": "High",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.2,
+      "confirmed_alert_lines": 6
+    },
+    "summary": "Error spike on APP between Dec 15 07:00 and 08:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.46 \u2192 0.83. Confirmed by 2 alert line(s).",
+    "evidence_log_ids": [
+      1980,
+      1981
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4636,
+        "observed": 0.8309,
+        "delta": 0.3673
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 2
+  },
+  {
+    "anomaly_id": "A-19",
+    "service": "KERNEL",
+    "window_start": "2005-11-16T03:00:00+00:00",
+    "window_end": "2005-11-16T04:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 67.2,
+    "severity": "High",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.2,
+      "confirmed_alert_lines": 6
+    },
+    "summary": "Error spike on KERNEL between Nov 16 03:00 and 04:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.41 \u2192 0.81. Confirmed by 2 alert line(s).",
+    "evidence_log_ids": [
+      1757,
+      1756
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8118,
+        "delta": 0.3998
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 2
+  },
+  {
+    "anomaly_id": "A-20",
+    "service": "KERNEL",
+    "window_start": "2005-07-18T22:00:00+00:00",
+    "window_end": "2005-07-19T00:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 66.2,
+    "severity": "High",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 4,
+      "warn_error_volume": 0.2,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on KERNEL between Jul 18 22:00 and 00:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; new WARN/ERROR templates 0.00 \u2192 1.00. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1029,
+      1030
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-21",
+    "service": "KERNEL",
+    "window_start": "2005-12-04T18:00:00+00:00",
+    "window_end": "2005-12-04T21:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 66.2,
+    "severity": "High",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 4,
+      "warn_error_volume": 0.2,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on KERNEL between Dec 04 18:00 and 21:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; new WARN/ERROR templates 0.00 \u2192 1.00. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1946,
+      1945
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-22",
+    "service": "APP",
+    "window_start": "2005-08-15T02:00:00+00:00",
+    "window_end": "2005-08-15T03:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 64.1,
+    "severity": "Medium",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on APP between Aug 15 02:00 and 03:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; new WARN/ERROR templates 0.00 \u2192 1.00. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1256
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-23",
+    "service": "APP",
+    "window_start": "2005-12-12T03:00:00+00:00",
+    "window_end": "2005-12-12T04:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 64.1,
+    "severity": "Medium",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on APP between Dec 12 03:00 and 04:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; new WARN/ERROR templates 0.00 \u2192 1.00. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1972
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-24",
+    "service": "KERNEL",
+    "window_start": "2005-08-09T19:00:00+00:00",
+    "window_end": "2005-08-09T20:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 64.1,
+    "severity": "Medium",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on KERNEL between Aug 09 19:00 and 20:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; new WARN/ERROR templates 0.00 \u2192 1.00. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1231
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-25",
+    "service": "APP",
+    "window_start": "2005-08-13T06:00:00+00:00",
+    "window_end": "2005-08-13T07:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 64.0,
+    "severity": "Medium",
+    "score_breakdown": {
+      "independent_detectors": 48,
+      "metrics_affected": 25,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 1.5,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -36.0
+    },
+    "summary": "Error spike on APP between Aug 13 06:00 and 07:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; errors / bucket 0.00 \u2192 15; log volume 0.00 \u2192 15.",
+    "evidence_log_ids": [
+      1238,
+      1239,
+      1240,
+      1241,
+      1242,
+      1243,
+      1244,
+      1245,
+      1246,
+      1247,
+      1248,
+      1249,
+      1250,
+      1251,
+      1252
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "errors": {
+        "baseline": 0.0,
+        "observed": 15.0,
+        "delta": 15.0
+      },
+      "logs": {
+        "baseline": 0.0,
+        "observed": 15.0,
+        "delta": 15.0
+      },
+      "multivariate": {
+        "baseline": 0.4636,
+        "observed": 0.8457,
+        "delta": 0.3821
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "iforest",
+      "new_pattern",
+      "threshold",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-26",
+    "service": "MMCS",
+    "window_start": "2005-08-03T23:00:00+00:00",
+    "window_end": "2005-08-04T00:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 64.0,
+    "severity": "Medium",
+    "score_breakdown": {
+      "independent_detectors": 48,
+      "metrics_affected": 20,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.9,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -31.9
+    },
+    "summary": "Error spike on MMCS between Aug 03 23:00 and 00:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; errors / bucket 0.00 \u2192 9.00; new WARN/ERROR templates 0.00 \u2192 1.00.",
+    "evidence_log_ids": [
+      1207,
+      1208,
+      1209,
+      1210,
+      1211,
+      1212,
+      1213,
+      1214,
+      1215
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "errors": {
+        "baseline": 0.0,
+        "observed": 9.0,
+        "delta": 9.0
+      },
+      "multivariate": {
+        "baseline": 0.4942,
+        "observed": 0.5534,
+        "delta": 0.0593
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "iforest",
+      "new_pattern",
+      "threshold",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-27",
+    "service": "MMCS",
+    "window_start": "2005-09-20T19:00:00+00:00",
+    "window_end": "2005-09-20T21:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 64.0,
+    "severity": "Medium",
+    "score_breakdown": {
+      "independent_detectors": 36,
+      "metrics_affected": 20,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 4,
+      "warn_error_volume": 2.6,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -23.6
+    },
+    "summary": "Error spike on MMCS between Sep 20 19:00 and 21:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; errors / bucket 0.00 \u2192 24; log volume 0.00 \u2192 24.",
+    "evidence_log_ids": [
+      1414,
+      1415,
+      1416,
+      1417,
+      1418,
+      1419,
+      1420,
+      1421,
+      1422,
+      1423,
+      1424,
+      1425,
+      1426,
+      1427,
+      1428,
+      1429,
+      1430,
+      1431,
+      1432,
+      1433,
+      1434,
+      1435,
+      1436,
+      1437,
+      1440,
+      1441
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "errors": {
+        "baseline": 0.0,
+        "observed": 24.0,
+        "delta": 24.0
+      },
+      "logs": {
+        "baseline": 0.0,
+        "observed": 24.0,
+        "delta": 24.0
+      },
+      "multivariate": {
+        "baseline": 0.4942,
+        "observed": 0.5555,
+        "delta": 0.0614
+      }
+    },
+    "detectors": [
+      "iforest",
+      "threshold",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-28",
+    "service": "DISCOVERY",
+    "window_start": "2005-08-02T22:00:00+00:00",
+    "window_end": "2005-08-03T01:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 64.0,
+    "severity": "Medium",
+    "score_breakdown": {
+      "independent_detectors": 36,
+      "metrics_affected": 15,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 6,
+      "warn_error_volume": 0.2,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -18.2
+    },
+    "summary": "Error spike on DISCOVERY between Aug 02 22:00 and 01:00 UTC. Evidence: error rate 0.0% \u2192 50.0%; IsolationForest score 0.47 \u2192 0.71; new WARN/ERROR templates 0.00 \u2192 1.00. First warning signal came 120 min before errors/failures started.",
+    "evidence_log_ids": [
+      1202,
+      1203
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 0.5,
+        "delta": 0.5
+      },
+      "multivariate": {
+        "baseline": 0.4704,
+        "observed": 0.7064,
+        "delta": 0.2359
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "iforest",
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-29",
+    "service": "APP",
+    "window_start": "2005-09-21T00:00:00+00:00",
+    "window_end": "2005-09-21T02:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 64.0,
+    "severity": "Medium",
+    "score_breakdown": {
+      "independent_detectors": 36,
+      "metrics_affected": 15,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 4,
+      "warn_error_volume": 1.2,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -17.2
+    },
+    "summary": "Error spike on APP between Sep 21 00:00 and 02:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; errors / bucket 0.00 \u2192 8.00; IsolationForest score 0.46 \u2192 0.84.",
+    "evidence_log_ids": [
+      1442,
+      1443,
+      1444,
+      1445,
+      1446,
+      1448,
+      1449,
+      1450,
+      1451,
+      1452,
+      1453,
+      1454
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "errors": {
+        "baseline": 0.0,
+        "observed": 8.0,
+        "delta": 8.0
+      },
+      "multivariate": {
+        "baseline": 0.4636,
+        "observed": 0.8428,
+        "delta": 0.3792
+      }
+    },
+    "detectors": [
+      "iforest",
+      "threshold",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-30",
+    "service": "DISCOVERY",
+    "window_start": "2005-07-01T15:00:00+00:00",
+    "window_end": "2005-07-01T19:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 64.0,
+    "severity": "Medium",
+    "score_breakdown": {
+      "independent_detectors": 36,
+      "metrics_affected": 15,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 4,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -16.1
+    },
+    "summary": "Error spike on DISCOVERY between Jul 01 15:00 and 19:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.47 \u2192 0.72; new WARN/ERROR templates 0.00 \u2192 1.00. First warning signal came 180 min before errors/failures started.",
+    "evidence_log_ids": [
+      522
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4704,
+        "observed": 0.7155,
+        "delta": 0.245
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "iforest",
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-31",
+    "service": "APP",
+    "window_start": "2005-12-09T20:00:00+00:00",
+    "window_end": "2005-12-09T21:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 64.0,
+    "severity": "Medium",
+    "score_breakdown": {
+      "independent_detectors": 36,
+      "metrics_affected": 15,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.8,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -14.8
+    },
+    "summary": "Error spike on APP between Dec 09 20:00 and 21:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; errors / bucket 0.00 \u2192 8.00; IsolationForest score 0.46 \u2192 0.84.",
+    "evidence_log_ids": [
+      1963,
+      1964,
+      1965,
+      1966,
+      1967,
+      1968,
+      1969,
+      1970
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "errors": {
+        "baseline": 0.0,
+        "observed": 8.0,
+        "delta": 8.0
+      },
+      "multivariate": {
+        "baseline": 0.4636,
+        "observed": 0.8428,
+        "delta": 0.3792
+      }
+    },
+    "detectors": [
+      "iforest",
+      "threshold",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-32",
+    "service": "HARDWARE",
+    "window_start": "2005-08-05T17:00:00+00:00",
+    "window_end": "2005-08-05T18:00:00+00:00",
+    "anomaly_type": "Crash / restart",
+    "is_benign_noise": false,
+    "severity_score": 64.0,
+    "severity": "Medium",
+    "score_breakdown": {
+      "independent_detectors": 36,
+      "metrics_affected": 15,
+      "signal_strength": 2.5,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -6.6
+    },
+    "summary": "Crash / restart on HARDWARE between Aug 05 17:00 and 18:00 UTC. Evidence: restarts / OOM 0.00 \u2192 1.00; new WARN/ERROR templates 0.00 \u2192 1.00; IsolationForest score 0.50 \u2192 0.54.",
+    "evidence_log_ids": [
+      1223
+    ],
+    "metric_delta": {
+      "multivariate": {
+        "baseline": 0.4952,
+        "observed": 0.5357,
+        "delta": 0.0405
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "restarts": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "iforest",
+      "new_pattern",
+      "threshold"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-33",
+    "service": "HARDWARE",
+    "window_start": "2005-12-03T17:00:00+00:00",
+    "window_end": "2005-12-03T18:00:00+00:00",
+    "anomaly_type": "Crash / restart",
+    "is_benign_noise": false,
+    "severity_score": 64.0,
+    "severity": "Medium",
+    "score_breakdown": {
+      "independent_detectors": 36,
+      "metrics_affected": 15,
+      "signal_strength": 2.5,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -6.6
+    },
+    "summary": "Crash / restart on HARDWARE between Dec 03 17:00 and 18:00 UTC. Evidence: restarts / OOM 0.00 \u2192 1.00; new WARN/ERROR templates 0.00 \u2192 1.00; IsolationForest score 0.50 \u2192 0.54.",
+    "evidence_log_ids": [
+      1933
+    ],
+    "metric_delta": {
+      "multivariate": {
+        "baseline": 0.4952,
+        "observed": 0.5357,
+        "delta": 0.0405
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "restarts": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "iforest",
+      "new_pattern",
+      "threshold"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-34",
+    "service": "KERNEL",
+    "window_start": "2005-07-09T18:00:00+00:00",
+    "window_end": "2005-07-09T21:00:00+00:00",
+    "anomaly_type": "Log volume change (possible outage)",
+    "is_benign_noise": true,
+    "severity_score": 64.0,
+    "severity": "Medium",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 6,
+      "warn_error_volume": 0.0,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -1.0
+    },
+    "summary": "Log volume change (possible outage) on KERNEL between Jul 09 18:00 and 21:00 UTC. Evidence: log volume 0.00 \u2192 35; IsolationForest score 0.41 \u2192 0.80.",
+    "evidence_log_ids": [],
+    "metric_delta": {
+      "logs": {
+        "baseline": 0.0,
+        "observed": 35.0,
+        "delta": 35.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8034,
+        "delta": 0.3914
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-35",
+    "service": "KERNEL",
+    "window_start": "2005-07-14T02:00:00+00:00",
+    "window_end": "2005-07-14T05:00:00+00:00",
+    "anomaly_type": "Log volume change (possible outage)",
+    "is_benign_noise": true,
+    "severity_score": 64.0,
+    "severity": "Medium",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 6,
+      "warn_error_volume": 0.0,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -1.0
+    },
+    "summary": "Log volume change (possible outage) on KERNEL between Jul 14 02:00 and 05:00 UTC. Evidence: log volume 0.00 \u2192 39; IsolationForest score 0.41 \u2192 0.80.",
+    "evidence_log_ids": [],
+    "metric_delta": {
+      "logs": {
+        "baseline": 0.0,
+        "observed": 39.0,
+        "delta": 39.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8048,
+        "delta": 0.3927
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-36",
+    "service": "APP",
+    "window_start": "2005-06-20T23:00:00+00:00",
+    "window_end": "2005-06-21T03:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 49.2,
+    "severity": "Medium",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 4,
+      "warn_error_volume": 0.2,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on APP between Jun 20 23:00 and 03:00 UTC. Evidence: error rate 0.0% \u2192 100.0%. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      362,
+      361
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-37",
+    "service": "DISCOVERY",
+    "window_start": "2005-06-28T16:00:00+00:00",
+    "window_end": "2005-06-28T17:00:00+00:00",
+    "anomaly_type": "New error pattern",
+    "is_benign_noise": false,
+    "severity_score": 40.8,
+    "severity": "Medium",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 1.7,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "New error pattern on DISCOVERY between Jun 28 16:00 and 17:00 UTC. Evidence: IsolationForest score 0.47 \u2192 0.68; new WARN/ERROR templates 0.00 \u2192 1.00. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      457
+    ],
+    "metric_delta": {
+      "multivariate": {
+        "baseline": 0.4704,
+        "observed": 0.6758,
+        "delta": 0.2053
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "iforest",
+      "new_pattern"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-38",
+    "service": "APP",
+    "window_start": "2005-08-13T20:00:00+00:00",
+    "window_end": "2005-08-14T00:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 4,
+      "warn_error_volume": 0.3,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -24.3
+    },
+    "summary": "Error spike on APP between Aug 13 20:00 and 00:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.46 \u2192 0.83.",
+    "evidence_log_ids": [
+      1253,
+      1254,
+      1255
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4636,
+        "observed": 0.8309,
+        "delta": 0.3673
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-39",
+    "service": "APP",
+    "window_start": "2005-11-03T15:00:00+00:00",
+    "window_end": "2005-11-03T17:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 4,
+      "warn_error_volume": 0.3,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -24.3
+    },
+    "summary": "Error spike on APP between Nov 03 15:00 and 17:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.46 \u2192 0.83.",
+    "evidence_log_ids": [
+      1528,
+      1529,
+      1530
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4636,
+        "observed": 0.8309,
+        "delta": 0.3673
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-40",
+    "service": "DISCOVERY",
+    "window_start": "2005-09-17T14:00:00+00:00",
+    "window_end": "2005-09-17T18:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 4,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -24.1
+    },
+    "summary": "Error spike on DISCOVERY between Sep 17 14:00 and 18:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.47 \u2192 0.72. First warning signal came 180 min before errors/failures started.",
+    "evidence_log_ids": [
+      1407
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4704,
+        "observed": 0.7155,
+        "delta": 0.245
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-41",
+    "service": "KERNEL",
+    "window_start": "2005-11-03T22:00:00+00:00",
+    "window_end": "2005-11-04T00:00:00+00:00",
+    "anomaly_type": "Log volume change (possible outage)",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 4,
+      "warn_error_volume": 0.0,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -24.0
+    },
+    "summary": "Log volume change (possible outage) on KERNEL between Nov 03 22:00 and 00:00 UTC. Evidence: log volume 0.00 \u2192 44; IsolationForest score 0.41 \u2192 0.81.",
+    "evidence_log_ids": [],
+    "metric_delta": {
+      "logs": {
+        "baseline": 0.0,
+        "observed": 44.0,
+        "delta": 44.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8067,
+        "delta": 0.3946
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-42",
+    "service": "KERNEL",
+    "window_start": "2005-11-04T17:00:00+00:00",
+    "window_end": "2005-11-04T19:00:00+00:00",
+    "anomaly_type": "Log volume change (possible outage)",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 4,
+      "warn_error_volume": 0.0,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -24.0
+    },
+    "summary": "Log volume change (possible outage) on KERNEL between Nov 04 17:00 and 19:00 UTC. Evidence: log volume 0.00 \u2192 26; IsolationForest score 0.41 \u2192 0.79.",
+    "evidence_log_ids": [],
+    "metric_delta": {
+      "logs": {
+        "baseline": 0.0,
+        "observed": 26.0,
+        "delta": 26.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.7891,
+        "delta": 0.3771
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-43",
+    "service": "KERNEL",
+    "window_start": "2005-12-01T14:00:00+00:00",
+    "window_end": "2005-12-01T17:00:00+00:00",
+    "anomaly_type": "Log volume change (possible outage)",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 4,
+      "warn_error_volume": 0.0,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -24.0
+    },
+    "summary": "Log volume change (possible outage) on KERNEL between Dec 01 14:00 and 17:00 UTC. Evidence: log volume 0.00 \u2192 64; IsolationForest score 0.41 \u2192 0.81.",
+    "evidence_log_ids": [],
+    "metric_delta": {
+      "logs": {
+        "baseline": 0.0,
+        "observed": 64.0,
+        "delta": 64.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8091,
+        "delta": 0.3971
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-44",
+    "service": "APP",
+    "window_start": "2005-10-13T01:00:00+00:00",
+    "window_end": "2005-10-13T02:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.3,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.3
+    },
+    "summary": "Error spike on APP between Oct 13 01:00 and 02:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.46 \u2192 0.84.",
+    "evidence_log_ids": [
+      1487,
+      1488,
+      1489
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4636,
+        "observed": 0.8402,
+        "delta": 0.3766
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-45",
+    "service": "APP",
+    "window_start": "2005-10-13T12:00:00+00:00",
+    "window_end": "2005-10-13T13:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.3,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.3
+    },
+    "summary": "Error spike on APP between Oct 13 12:00 and 13:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.46 \u2192 0.84.",
+    "evidence_log_ids": [
+      1490,
+      1491,
+      1492
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4636,
+        "observed": 0.8402,
+        "delta": 0.3766
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-46",
+    "service": "APP",
+    "window_start": "2005-09-19T16:00:00+00:00",
+    "window_end": "2005-09-19T17:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.2,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.2
+    },
+    "summary": "Error spike on APP between Sep 19 16:00 and 17:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.46 \u2192 0.83.",
+    "evidence_log_ids": [
+      1409,
+      1410
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4636,
+        "observed": 0.8309,
+        "delta": 0.3673
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-47",
+    "service": "APP",
+    "window_start": "2005-10-20T15:00:00+00:00",
+    "window_end": "2005-10-20T16:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.2,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.2
+    },
+    "summary": "Error spike on APP between Oct 20 15:00 and 16:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.46 \u2192 0.83.",
+    "evidence_log_ids": [
+      1511,
+      1512
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4636,
+        "observed": 0.8309,
+        "delta": 0.3673
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-48",
+    "service": "APP",
+    "window_start": "2005-11-07T12:00:00+00:00",
+    "window_end": "2005-11-07T13:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.2,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.2
+    },
+    "summary": "Error spike on APP between Nov 07 12:00 and 13:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.46 \u2192 0.83.",
+    "evidence_log_ids": [
+      1693,
+      1694
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4636,
+        "observed": 0.8309,
+        "delta": 0.3673
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-49",
+    "service": "APP",
+    "window_start": "2005-12-09T06:00:00+00:00",
+    "window_end": "2005-12-09T07:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.2,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.2
+    },
+    "summary": "Error spike on APP between Dec 09 06:00 and 07:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.46 \u2192 0.83.",
+    "evidence_log_ids": [
+      1959,
+      1960
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4636,
+        "observed": 0.8309,
+        "delta": 0.3673
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-50",
+    "service": "APP",
+    "window_start": "2005-07-14T23:00:00+00:00",
+    "window_end": "2005-07-15T00:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.1
+    },
+    "summary": "Error spike on APP between Jul 14 23:00 and 00:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; new WARN/ERROR templates 0.00 \u2192 1.00.",
+    "evidence_log_ids": [
+      945
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-51",
+    "service": "APP",
+    "window_start": "2005-10-01T12:00:00+00:00",
+    "window_end": "2005-10-01T13:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.1
+    },
+    "summary": "Error spike on APP between Oct 01 12:00 and 13:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; new WARN/ERROR templates 0.00 \u2192 1.00.",
+    "evidence_log_ids": [
+      1473
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-52",
+    "service": "APP",
+    "window_start": "2005-12-21T15:00:00+00:00",
+    "window_end": "2005-12-21T16:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.1
+    },
+    "summary": "Error spike on APP between Dec 21 15:00 and 16:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; new WARN/ERROR templates 0.00 \u2192 1.00.",
+    "evidence_log_ids": [
+      1988
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-53",
+    "service": "DISCOVERY",
+    "window_start": "2005-08-03T04:00:00+00:00",
+    "window_end": "2005-08-03T05:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.1
+    },
+    "summary": "Error spike on DISCOVERY between Aug 03 04:00 and 05:00 UTC. Evidence: error rate 0.0% \u2192 50.0%; IsolationForest score 0.47 \u2192 0.71.",
+    "evidence_log_ids": [
+      1204
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 0.5,
+        "delta": 0.5
+      },
+      "multivariate": {
+        "baseline": 0.4704,
+        "observed": 0.7064,
+        "delta": 0.2359
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-54",
+    "service": "DISCOVERY",
+    "window_start": "2005-08-03T09:00:00+00:00",
+    "window_end": "2005-08-03T10:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.1
+    },
+    "summary": "Error spike on DISCOVERY between Aug 03 09:00 and 10:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.47 \u2192 0.72.",
+    "evidence_log_ids": [
+      1206
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4704,
+        "observed": 0.7155,
+        "delta": 0.245
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-55",
+    "service": "DISCOVERY",
+    "window_start": "2005-08-28T01:00:00+00:00",
+    "window_end": "2005-08-28T02:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.1
+    },
+    "summary": "Error spike on DISCOVERY between Aug 28 01:00 and 02:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; IsolationForest score 0.47 \u2192 0.72.",
+    "evidence_log_ids": [
+      1329
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4704,
+        "observed": 0.7155,
+        "delta": 0.245
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-56",
+    "service": "KERNEL",
+    "window_start": "2005-09-21T01:00:00+00:00",
+    "window_end": "2005-09-21T02:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.1
+    },
+    "summary": "Error spike on KERNEL between Sep 21 01:00 and 02:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; new WARN/ERROR templates 0.00 \u2192 1.00.",
+    "evidence_log_ids": [
+      1447
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-57",
+    "service": "KERNEL",
+    "window_start": "2005-11-24T14:00:00+00:00",
+    "window_end": "2005-11-24T15:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.1
+    },
+    "summary": "Error spike on KERNEL between Nov 24 14:00 and 15:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; new WARN/ERROR templates 0.00 \u2192 1.00.",
+    "evidence_log_ids": [
+      1786
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-58",
+    "service": "KERNEL",
+    "window_start": "2005-11-27T00:00:00+00:00",
+    "window_end": "2005-11-27T01:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.1
+    },
+    "summary": "Error spike on KERNEL between Nov 27 00:00 and 01:00 UTC. Evidence: error rate 0.0% \u2192 50.0%; new WARN/ERROR templates 0.00 \u2192 1.00.",
+    "evidence_log_ids": [
+      1795
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 0.5,
+        "delta": 0.5
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-59",
+    "service": "KERNEL",
+    "window_start": "2005-12-06T02:00:00+00:00",
+    "window_end": "2005-12-06T03:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.1
+    },
+    "summary": "Error spike on KERNEL between Dec 06 02:00 and 03:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; new WARN/ERROR templates 0.00 \u2192 1.00.",
+    "evidence_log_ids": [
+      1947
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-60",
+    "service": "KERNEL",
+    "window_start": "2005-12-07T01:00:00+00:00",
+    "window_end": "2005-12-07T02:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.1
+    },
+    "summary": "Error spike on KERNEL between Dec 07 01:00 and 02:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; new WARN/ERROR templates 0.00 \u2192 1.00.",
+    "evidence_log_ids": [
+      1950
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-61",
+    "service": "KERNEL",
+    "window_start": "2005-12-26T06:00:00+00:00",
+    "window_end": "2005-12-26T07:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.1
+    },
+    "summary": "Error spike on KERNEL between Dec 26 06:00 and 07:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; new WARN/ERROR templates 0.00 \u2192 1.00.",
+    "evidence_log_ids": [
+      1989
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-62",
+    "service": "KERNEL",
+    "window_start": "2005-12-26T13:00:00+00:00",
+    "window_end": "2005-12-26T14:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.1
+    },
+    "summary": "Error spike on KERNEL between Dec 26 13:00 and 14:00 UTC. Evidence: error rate 0.0% \u2192 100.0%; new WARN/ERROR templates 0.00 \u2192 1.00.",
+    "evidence_log_ids": [
+      1990
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "new_pattern",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-63",
+    "service": "KERNEL",
+    "window_start": "2005-07-10T04:00:00+00:00",
+    "window_end": "2005-07-10T05:00:00+00:00",
+    "anomaly_type": "Log volume change (possible outage)",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.0,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.0
+    },
+    "summary": "Log volume change (possible outage) on KERNEL between Jul 10 04:00 and 05:00 UTC. Evidence: log volume 0.50 \u2192 44; IsolationForest score 0.41 \u2192 0.81.",
+    "evidence_log_ids": [],
+    "metric_delta": {
+      "logs": {
+        "baseline": 0.5,
+        "observed": 44.0,
+        "delta": 43.5
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8067,
+        "delta": 0.3946
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-64",
+    "service": "KERNEL",
+    "window_start": "2005-07-16T06:00:00+00:00",
+    "window_end": "2005-07-16T07:00:00+00:00",
+    "anomaly_type": "Log volume change (possible outage)",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.0,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.0
+    },
+    "summary": "Log volume change (possible outage) on KERNEL between Jul 16 06:00 and 07:00 UTC. Evidence: log volume 0.00 \u2192 33; IsolationForest score 0.41 \u2192 0.80.",
+    "evidence_log_ids": [],
+    "metric_delta": {
+      "logs": {
+        "baseline": 0.0,
+        "observed": 33.0,
+        "delta": 33.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8026,
+        "delta": 0.3905
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-65",
+    "service": "KERNEL",
+    "window_start": "2005-07-17T11:00:00+00:00",
+    "window_end": "2005-07-17T12:00:00+00:00",
+    "anomaly_type": "Log volume change (possible outage)",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.0,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.0
+    },
+    "summary": "Log volume change (possible outage) on KERNEL between Jul 17 11:00 and 12:00 UTC. Evidence: log volume 0.00 \u2192 26; IsolationForest score 0.41 \u2192 0.79.",
+    "evidence_log_ids": [],
+    "metric_delta": {
+      "logs": {
+        "baseline": 0.0,
+        "observed": 26.0,
+        "delta": 26.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.7891,
+        "delta": 0.3771
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-66",
+    "service": "KERNEL",
+    "window_start": "2005-07-20T23:00:00+00:00",
+    "window_end": "2005-07-21T00:00:00+00:00",
+    "anomaly_type": "Log volume change (possible outage)",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.0,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.0
+    },
+    "summary": "Log volume change (possible outage) on KERNEL between Jul 20 23:00 and 00:00 UTC. Evidence: log volume 0.00 \u2192 31; IsolationForest score 0.41 \u2192 0.80.",
+    "evidence_log_ids": [],
+    "metric_delta": {
+      "logs": {
+        "baseline": 0.0,
+        "observed": 31.0,
+        "delta": 31.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.7977,
+        "delta": 0.3857
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-67",
+    "service": "KERNEL",
+    "window_start": "2005-07-24T00:00:00+00:00",
+    "window_end": "2005-07-24T01:00:00+00:00",
+    "anomaly_type": "Log volume change (possible outage)",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.0,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.0
+    },
+    "summary": "Log volume change (possible outage) on KERNEL between Jul 24 00:00 and 01:00 UTC. Evidence: log volume 0.00 \u2192 36; IsolationForest score 0.41 \u2192 0.80.",
+    "evidence_log_ids": [],
+    "metric_delta": {
+      "logs": {
+        "baseline": 0.0,
+        "observed": 36.0,
+        "delta": 36.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8045,
+        "delta": 0.3925
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-68",
+    "service": "KERNEL",
+    "window_start": "2005-07-27T02:00:00+00:00",
+    "window_end": "2005-07-27T03:00:00+00:00",
+    "anomaly_type": "Log volume change (possible outage)",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.0,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.0
+    },
+    "summary": "Log volume change (possible outage) on KERNEL between Jul 27 02:00 and 03:00 UTC. Evidence: log volume 0.00 \u2192 25; IsolationForest score 0.41 \u2192 0.79.",
+    "evidence_log_ids": [],
+    "metric_delta": {
+      "logs": {
+        "baseline": 0.0,
+        "observed": 25.0,
+        "delta": 25.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.7889,
+        "delta": 0.3768
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-69",
+    "service": "KERNEL",
+    "window_start": "2005-08-26T19:00:00+00:00",
+    "window_end": "2005-08-26T20:00:00+00:00",
+    "anomaly_type": "Log volume change (possible outage)",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 24,
+      "metrics_affected": 10,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 2,
+      "warn_error_volume": 0.0,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -22.0
+    },
+    "summary": "Log volume change (possible outage) on KERNEL between Aug 26 19:00 and 20:00 UTC. Evidence: log volume 0.00 \u2192 37; IsolationForest score 0.41 \u2192 0.80.",
+    "evidence_log_ids": [],
+    "metric_delta": {
+      "logs": {
+        "baseline": 0.0,
+        "observed": 37.0,
+        "delta": 37.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8045,
+        "delta": 0.3925
+      }
+    },
+    "detectors": [
+      "iforest",
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-70",
+    "service": "APP",
+    "window_start": "2005-12-01T03:00:00+00:00",
+    "window_end": "2005-12-01T05:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 39.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 15,
+      "persistence": 4,
+      "warn_error_volume": 0.2,
+      "confirmed_alert_lines": 0,
+      "no_failure_line_cap": -7.2
+    },
+    "summary": "Error spike on APP between Dec 01 03:00 and 05:00 UTC. Evidence: error rate 0.0% \u2192 100.0%.",
+    "evidence_log_ids": [
+      1804,
+      1805
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-71",
+    "service": "APP",
+    "window_start": "2005-06-16T21:00:00+00:00",
+    "window_end": "2005-06-16T22:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 32.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on APP between Jun 16 21:00 and 22:00 UTC. Evidence: error rate 0.0% \u2192 100.0%. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      345
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-72",
+    "service": "APP",
+    "window_start": "2005-09-11T10:00:00+00:00",
+    "window_end": "2005-09-11T11:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 32.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on APP between Sep 11 10:00 and 11:00 UTC. Evidence: error rate 0.0% \u2192 100.0%. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1398
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-73",
+    "service": "APP",
+    "window_start": "2005-09-15T15:00:00+00:00",
+    "window_end": "2005-09-15T16:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 32.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on APP between Sep 15 15:00 and 16:00 UTC. Evidence: error rate 0.0% \u2192 100.0%. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1404
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-74",
+    "service": "APP",
+    "window_start": "2005-09-27T00:00:00+00:00",
+    "window_end": "2005-09-27T01:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 32.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on APP between Sep 27 00:00 and 01:00 UTC. Evidence: error rate 0.0% \u2192 100.0%. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1464
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-75",
+    "service": "APP",
+    "window_start": "2005-10-06T11:00:00+00:00",
+    "window_end": "2005-10-06T12:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 32.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on APP between Oct 06 11:00 and 12:00 UTC. Evidence: error rate 0.0% \u2192 100.0%. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1479
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-76",
+    "service": "APP",
+    "window_start": "2005-10-10T19:00:00+00:00",
+    "window_end": "2005-10-10T20:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 32.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on APP between Oct 10 19:00 and 20:00 UTC. Evidence: error rate 0.0% \u2192 100.0%. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1485
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-77",
+    "service": "APP",
+    "window_start": "2005-10-16T22:00:00+00:00",
+    "window_end": "2005-10-16T23:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 32.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on APP between Oct 16 22:00 and 23:00 UTC. Evidence: error rate 0.0% \u2192 100.0%. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1501
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-78",
+    "service": "APP",
+    "window_start": "2005-11-24T17:00:00+00:00",
+    "window_end": "2005-11-24T18:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 32.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on APP between Nov 24 17:00 and 18:00 UTC. Evidence: error rate 0.0% \u2192 100.0%. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1787
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-79",
+    "service": "APP",
+    "window_start": "2005-11-25T09:00:00+00:00",
+    "window_end": "2005-11-25T10:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 32.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on APP between Nov 25 09:00 and 10:00 UTC. Evidence: error rate 0.0% \u2192 100.0%. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1789
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-80",
+    "service": "APP",
+    "window_start": "2005-11-26T12:00:00+00:00",
+    "window_end": "2005-11-26T13:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 32.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on APP between Nov 26 12:00 and 13:00 UTC. Evidence: error rate 0.0% \u2192 100.0%. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1791
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-81",
+    "service": "APP",
+    "window_start": "2005-11-26T22:00:00+00:00",
+    "window_end": "2005-11-26T23:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 32.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on APP between Nov 26 22:00 and 23:00 UTC. Evidence: error rate 0.0% \u2192 100.0%. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1794
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-82",
+    "service": "KERNEL",
+    "window_start": "2005-09-03T14:00:00+00:00",
+    "window_end": "2005-09-03T15:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 32.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on KERNEL between Sep 03 14:00 and 15:00 UTC. Evidence: error rate 0.0% \u2192 100.0%. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1386
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-83",
+    "service": "KERNEL",
+    "window_start": "2005-09-04T22:00:00+00:00",
+    "window_end": "2005-09-04T23:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 32.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on KERNEL between Sep 04 22:00 and 23:00 UTC. Evidence: error rate 0.0% \u2192 100.0%. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1389
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-84",
+    "service": "KERNEL",
+    "window_start": "2005-09-08T18:00:00+00:00",
+    "window_end": "2005-09-08T19:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 32.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on KERNEL between Sep 08 18:00 and 19:00 UTC. Evidence: error rate 0.0% \u2192 100.0%. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1391
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-85",
+    "service": "KERNEL",
+    "window_start": "2005-09-13T16:00:00+00:00",
+    "window_end": "2005-09-13T17:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 32.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on KERNEL between Sep 13 16:00 and 17:00 UTC. Evidence: error rate 0.0% \u2192 100.0%. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1403
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-86",
+    "service": "KERNEL",
+    "window_start": "2005-11-09T01:00:00+00:00",
+    "window_end": "2005-11-09T02:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 32.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on KERNEL between Nov 09 01:00 and 02:00 UTC. Evidence: error rate 0.0% \u2192 100.0%. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1718
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-87",
+    "service": "KERNEL",
+    "window_start": "2005-11-11T03:00:00+00:00",
+    "window_end": "2005-11-11T04:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": false,
+    "severity_score": 32.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 3
+    },
+    "summary": "Error spike on KERNEL between Nov 11 03:00 and 04:00 UTC. Evidence: error rate 0.0% \u2192 100.0%. Confirmed by 1 alert line(s).",
+    "evidence_log_ids": [
+      1739
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 1
+  },
+  {
+    "anomaly_id": "A-88",
+    "service": "APP",
+    "window_start": "2005-06-08T01:00:00+00:00",
+    "window_end": "2005-06-08T02:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 29.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Error spike on APP between Jun 08 01:00 and 02:00 UTC. Evidence: error rate 0.0% \u2192 100.0%.",
+    "evidence_log_ids": [
+      84
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-89",
+    "service": "APP",
+    "window_start": "2005-06-22T01:00:00+00:00",
+    "window_end": "2005-06-22T02:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 29.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Error spike on APP between Jun 22 01:00 and 02:00 UTC. Evidence: error rate 0.0% \u2192 100.0%.",
+    "evidence_log_ids": [
+      371
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-90",
+    "service": "APP",
+    "window_start": "2005-06-25T21:00:00+00:00",
+    "window_end": "2005-06-25T22:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 29.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Error spike on APP between Jun 25 21:00 and 22:00 UTC. Evidence: error rate 0.0% \u2192 100.0%.",
+    "evidence_log_ids": [
+      428
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-91",
+    "service": "APP",
+    "window_start": "2005-06-30T23:00:00+00:00",
+    "window_end": "2005-07-01T00:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 29.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Error spike on APP between Jun 30 23:00 and 00:00 UTC. Evidence: error rate 0.0% \u2192 100.0%.",
+    "evidence_log_ids": [
+      496
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-92",
+    "service": "APP",
+    "window_start": "2005-07-09T11:00:00+00:00",
+    "window_end": "2005-07-09T12:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 29.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Error spike on APP between Jul 09 11:00 and 12:00 UTC. Evidence: error rate 0.0% \u2192 100.0%.",
+    "evidence_log_ids": [
+      622
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-93",
+    "service": "APP",
+    "window_start": "2005-07-11T19:00:00+00:00",
+    "window_end": "2005-07-11T20:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 29.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Error spike on APP between Jul 11 19:00 and 20:00 UTC. Evidence: error rate 0.0% \u2192 100.0%.",
+    "evidence_log_ids": [
+      821
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-94",
+    "service": "APP",
+    "window_start": "2005-08-17T19:00:00+00:00",
+    "window_end": "2005-08-17T20:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 29.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Error spike on APP between Aug 17 19:00 and 20:00 UTC. Evidence: error rate 0.0% \u2192 100.0%.",
+    "evidence_log_ids": [
+      1262
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-95",
+    "service": "APP",
+    "window_start": "2005-08-22T14:00:00+00:00",
+    "window_end": "2005-08-22T15:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 29.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Error spike on APP between Aug 22 14:00 and 15:00 UTC. Evidence: error rate 0.0% \u2192 100.0%.",
+    "evidence_log_ids": [
+      1271
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-96",
+    "service": "APP",
+    "window_start": "2005-08-23T11:00:00+00:00",
+    "window_end": "2005-08-23T12:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 29.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Error spike on APP between Aug 23 11:00 and 12:00 UTC. Evidence: error rate 0.0% \u2192 100.0%.",
+    "evidence_log_ids": [
+      1278
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-97",
+    "service": "APP",
+    "window_start": "2005-09-02T13:00:00+00:00",
+    "window_end": "2005-09-02T14:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 29.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Error spike on APP between Sep 02 13:00 and 14:00 UTC. Evidence: error rate 0.0% \u2192 100.0%.",
+    "evidence_log_ids": [
+      1379
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-98",
+    "service": "APP",
+    "window_start": "2005-09-03T12:00:00+00:00",
+    "window_end": "2005-09-03T13:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 29.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Error spike on APP between Sep 03 12:00 and 13:00 UTC. Evidence: error rate 0.0% \u2192 100.0%.",
+    "evidence_log_ids": [
+      1385
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-99",
+    "service": "APP",
+    "window_start": "2005-09-11T06:00:00+00:00",
+    "window_end": "2005-09-11T07:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 29.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Error spike on APP between Sep 11 06:00 and 07:00 UTC. Evidence: error rate 0.0% \u2192 100.0%.",
+    "evidence_log_ids": [
+      1397
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-100",
+    "service": "APP",
+    "window_start": "2005-09-19T21:00:00+00:00",
+    "window_end": "2005-09-19T22:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 29.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Error spike on APP between Sep 19 21:00 and 22:00 UTC. Evidence: error rate 0.0% \u2192 100.0%.",
+    "evidence_log_ids": [
+      1412
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-101",
+    "service": "APP",
+    "window_start": "2005-10-05T11:00:00+00:00",
+    "window_end": "2005-10-05T12:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 29.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Error spike on APP between Oct 05 11:00 and 12:00 UTC. Evidence: error rate 0.0% \u2192 100.0%.",
+    "evidence_log_ids": [
+      1478
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-102",
+    "service": "APP",
+    "window_start": "2005-10-25T14:00:00+00:00",
+    "window_end": "2005-10-25T15:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 29.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Error spike on APP between Oct 25 14:00 and 15:00 UTC. Evidence: error rate 0.0% \u2192 100.0%.",
+    "evidence_log_ids": [
+      1516
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-103",
+    "service": "APP",
+    "window_start": "2005-10-30T16:00:00+00:00",
+    "window_end": "2005-10-30T17:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 29.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Error spike on APP between Oct 30 16:00 and 17:00 UTC. Evidence: error rate 0.0% \u2192 100.0%.",
+    "evidence_log_ids": [
+      1523
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-104",
+    "service": "APP",
+    "window_start": "2005-11-17T13:00:00+00:00",
+    "window_end": "2005-11-17T14:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 29.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Error spike on APP between Nov 17 13:00 and 14:00 UTC. Evidence: error rate 0.0% \u2192 100.0%.",
+    "evidence_log_ids": [
+      1758
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-105",
+    "service": "APP",
+    "window_start": "2005-12-14T22:00:00+00:00",
+    "window_end": "2005-12-14T23:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 29.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Error spike on APP between Dec 14 22:00 and 23:00 UTC. Evidence: error rate 0.0% \u2192 100.0%.",
+    "evidence_log_ids": [
+      1976
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-106",
+    "service": "KERNEL",
+    "window_start": "2005-11-09T08:00:00+00:00",
+    "window_end": "2005-11-09T09:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 29.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Error spike on KERNEL between Nov 09 08:00 and 09:00 UTC. Evidence: error rate 0.0% \u2192 100.0%.",
+    "evidence_log_ids": [
+      1719
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-107",
+    "service": "KERNEL",
+    "window_start": "2005-07-01T11:00:00+00:00",
+    "window_end": "2005-07-01T12:00:00+00:00",
+    "anomaly_type": "Log volume change (possible outage)",
+    "is_benign_noise": true,
+    "severity_score": 29.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 10.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.0,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Log volume change (possible outage) on KERNEL between Jul 01 11:00 and 12:00 UTC. Evidence: log volume 0.00 \u2192 21.",
+    "evidence_log_ids": [],
+    "metric_delta": {
+      "logs": {
+        "baseline": 0.0,
+        "observed": 21.0,
+        "delta": 21.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-108",
+    "service": "KERNEL",
+    "window_start": "2005-06-25T16:00:00+00:00",
+    "window_end": "2005-06-25T17:00:00+00:00",
+    "anomaly_type": "Log volume change (possible outage)",
+    "is_benign_noise": true,
+    "severity_score": 28.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 9.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.0,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Log volume change (possible outage) on KERNEL between Jun 25 16:00 and 17:00 UTC. Evidence: log volume 0.00 \u2192 18.",
+    "evidence_log_ids": [],
+    "metric_delta": {
+      "logs": {
+        "baseline": 0.0,
+        "observed": 18.0,
+        "delta": 18.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-109",
+    "service": "KERNEL",
+    "window_start": "2005-06-26T16:00:00+00:00",
+    "window_end": "2005-06-26T17:00:00+00:00",
+    "anomaly_type": "Log volume change (possible outage)",
+    "is_benign_noise": true,
+    "severity_score": 27.1,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 8.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Log volume change (possible outage) on KERNEL between Jun 26 16:00 and 17:00 UTC. Evidence: log volume 0.00 \u2192 16.",
+    "evidence_log_ids": [
+      430
+    ],
+    "metric_delta": {
+      "logs": {
+        "baseline": 0.0,
+        "observed": 16.0,
+        "delta": 16.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-110",
+    "service": "KERNEL",
+    "window_start": "2005-07-01T23:00:00+00:00",
+    "window_end": "2005-07-02T00:00:00+00:00",
+    "anomaly_type": "Log volume change (possible outage)",
+    "is_benign_noise": true,
+    "severity_score": 27.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 8.0,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.0,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Log volume change (possible outage) on KERNEL between Jul 01 23:00 and 00:00 UTC. Evidence: log volume 0.00 \u2192 16.",
+    "evidence_log_ids": [],
+    "metric_delta": {
+      "logs": {
+        "baseline": 0.0,
+        "observed": 16.0,
+        "delta": 16.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-111",
+    "service": "KERNEL",
+    "window_start": "2005-06-30T15:00:00+00:00",
+    "window_end": "2005-06-30T16:00:00+00:00",
+    "anomaly_type": "Log volume change (possible outage)",
+    "is_benign_noise": true,
+    "severity_score": 26.5,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 7.5,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.0,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Log volume change (possible outage) on KERNEL between Jun 30 15:00 and 16:00 UTC. Evidence: log volume 0.00 \u2192 15.",
+    "evidence_log_ids": [],
+    "metric_delta": {
+      "logs": {
+        "baseline": 0.0,
+        "observed": 15.0,
+        "delta": 15.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-112",
+    "service": "KERNEL",
+    "window_start": "2005-07-23T18:00:00+00:00",
+    "window_end": "2005-07-23T19:00:00+00:00",
+    "anomaly_type": "Log volume change (possible outage)",
+    "is_benign_noise": true,
+    "severity_score": 26.5,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 7.5,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.0,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Log volume change (possible outage) on KERNEL between Jul 23 18:00 and 19:00 UTC. Evidence: log volume 0.00 \u2192 15.",
+    "evidence_log_ids": [],
+    "metric_delta": {
+      "logs": {
+        "baseline": 0.0,
+        "observed": 15.0,
+        "delta": 15.0
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-113",
+    "service": "DISCOVERY",
+    "window_start": "2005-09-20T18:00:00+00:00",
+    "window_end": "2005-09-20T20:00:00+00:00",
+    "anomaly_type": "Unusual behaviour (ML)",
+    "is_benign_noise": true,
+    "severity_score": 23.0,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 1.7,
+      "hard_failure_signal": 0,
+      "persistence": 4,
+      "warn_error_volume": 0.3,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Unusual behaviour (ML) on DISCOVERY between Sep 20 18:00 and 20:00 UTC. Evidence: IsolationForest score 0.47 \u2192 0.67.",
+    "evidence_log_ids": [
+      1413,
+      1438,
+      1439
+    ],
+    "metric_delta": {
+      "multivariate": {
+        "baseline": 0.4704,
+        "observed": 0.6738,
+        "delta": 0.2033
+      }
+    },
+    "detectors": [
+      "iforest"
+    ],
+    "confirmed_alert_lines": 0
+  },
+  {
+    "anomaly_id": "A-114",
+    "service": "KERNEL",
+    "window_start": "2005-06-05T15:00:00+00:00",
+    "window_end": "2005-06-05T16:00:00+00:00",
+    "anomaly_type": "Error spike",
+    "is_benign_noise": true,
+    "severity_score": 21.9,
+    "severity": "Low",
+    "score_breakdown": {
+      "independent_detectors": 12,
+      "metrics_affected": 5,
+      "signal_strength": 2.8,
+      "hard_failure_signal": 0,
+      "persistence": 2,
+      "warn_error_volume": 0.1,
+      "confirmed_alert_lines": 0
+    },
+    "summary": "Error spike on KERNEL between Jun 05 15:00 and 16:00 UTC. Evidence: error rate 0.0% \u2192 11.1%.",
+    "evidence_log_ids": [
+      31
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 0.1111,
+        "delta": 0.1111
+      }
+    },
+    "detectors": [
+      "zscore"
+    ],
+    "confirmed_alert_lines": 0
+  }
+]

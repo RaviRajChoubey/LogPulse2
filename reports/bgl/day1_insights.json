@@ -1,0 +1,2280 @@
+[
+  {
+    "finding_id": "F-01",
+    "title": "Error spike on KERNEL",
+    "service": "KERNEL",
+    "severity": "High",
+    "explanation": "Error spike on KERNEL between 2005-06-12 00:00 and 2005-06-12 07:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%; errors 0 \u2192 15; logs 0 \u2192 15. Flagged by 3 detector(s): iforest, threshold, zscore. 60 line(s) in the window are scored as hard failures by the event scorer. Example (log 110): \"data TLB error interrupt\". Status: confirmed incident (high severity, several detectors agree and failure lines are present).",
+    "evidence_log_ids": [
+      110,
+      109,
+      108,
+      107,
+      111,
+      112,
+      113,
+      114,
+      118,
+      117,
+      116,
+      115,
+      123,
+      124,
+      125,
+      126,
+      119,
+      120,
+      121,
+      122,
+      127,
+      128,
+      129,
+      130,
+      134,
+      133,
+      132,
+      131,
+      155,
+      156,
+      149,
+      150,
+      135,
+      136,
+      138,
+      140,
+      145,
+      141,
+      142,
+      143,
+      146,
+      144,
+      148,
+      147,
+      159,
+      160,
+      157,
+      158,
+      151,
+      152
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "errors": {
+        "baseline": 0.0,
+        "observed": 15.0,
+        "delta": 15.0
+      },
+      "logs": {
+        "baseline": 0.0,
+        "observed": 15.0,
+        "delta": 15.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8426,
+        "delta": 0.4305
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.95,
+    "status": "confirmed incident",
+    "anomaly_id": "A-01",
+    "window_start": "2005-06-12T00:00:00+00:00",
+    "window_end": "2005-06-12T07:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 110,
+          "timestamp": "2005-06-12 01:03:02",
+          "level": "FATAL",
+          "message": "data TLB error interrupt"
+        },
+        {
+          "log_id": 109,
+          "timestamp": "2005-06-12 01:02:09",
+          "level": "FATAL",
+          "message": "data TLB error interrupt"
+        },
+        {
+          "log_id": 108,
+          "timestamp": "2005-06-12 00:54:54",
+          "level": "FATAL",
+          "message": "data TLB error interrupt"
+        },
+        {
+          "log_id": 107,
+          "timestamp": "2005-06-12 00:53:42",
+          "level": "FATAL",
+          "message": "data TLB error interrupt"
+        },
+        {
+          "log_id": 111,
+          "timestamp": "2005-06-12 01:13:56",
+          "level": "FATAL",
+          "message": "data TLB error interrupt"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-02",
+    "title": "Error spike on KERNEL",
+    "service": "KERNEL",
+    "severity": "High",
+    "explanation": "Error spike on KERNEL between 2005-06-14 16:00 and 2005-06-14 19:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%; errors 0 \u2192 57; logs 0 \u2192 57. Flagged by 3 detector(s): iforest, threshold, zscore. 22 line(s) in the window are scored as hard failures by the event scorer. Example (log 185): \"data storage interrupt\". Status: confirmed incident (high severity, several detectors agree and failure lines are present).",
+    "evidence_log_ids": [
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      201,
+      209,
+      210,
+      211,
+      212,
+      213,
+      215,
+      217,
+      219,
+      222,
+      225,
+      226,
+      227,
+      228,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      214,
+      216,
+      218,
+      220,
+      221,
+      223,
+      224,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "errors": {
+        "baseline": 0.0,
+        "observed": 57.0,
+        "delta": 57.0
+      },
+      "logs": {
+        "baseline": 0.0,
+        "observed": 57.0,
+        "delta": 57.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8613,
+        "delta": 0.4493
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.95,
+    "status": "confirmed incident",
+    "anomaly_id": "A-02",
+    "window_start": "2005-06-14T16:00:00+00:00",
+    "window_end": "2005-06-14T19:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 185,
+          "timestamp": "2005-06-14 16:06:45",
+          "level": "FATAL",
+          "message": "data storage interrupt"
+        },
+        {
+          "log_id": 186,
+          "timestamp": "2005-06-14 16:07:57",
+          "level": "FATAL",
+          "message": "data storage interrupt"
+        },
+        {
+          "log_id": 187,
+          "timestamp": "2005-06-14 16:08:48",
+          "level": "FATAL",
+          "message": "data storage interrupt"
+        },
+        {
+          "log_id": 188,
+          "timestamp": "2005-06-14 16:09:20",
+          "level": "FATAL",
+          "message": "data storage interrupt"
+        },
+        {
+          "log_id": 189,
+          "timestamp": "2005-06-14 16:09:30",
+          "level": "FATAL",
+          "message": "data storage interrupt"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-03",
+    "title": "Error spike on KERNEL",
+    "service": "KERNEL",
+    "severity": "High",
+    "explanation": "Error spike on KERNEL between 2005-06-14 00:00 and 2005-06-14 01:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%; errors 0 \u2192 15; logs 0 \u2192 15. Flagged by 3 detector(s): iforest, threshold, zscore. 8 line(s) in the window are scored as hard failures by the event scorer. Example (log 165): \"data storage interrupt\". Status: confirmed incident (high severity, several detectors agree and failure lines are present).",
+    "evidence_log_ids": [
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "errors": {
+        "baseline": 0.0,
+        "observed": 15.0,
+        "delta": 15.0
+      },
+      "logs": {
+        "baseline": 0.0,
+        "observed": 15.0,
+        "delta": 15.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8426,
+        "delta": 0.4305
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.95,
+    "status": "confirmed incident",
+    "anomaly_id": "A-03",
+    "window_start": "2005-06-14T00:00:00+00:00",
+    "window_end": "2005-06-14T01:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 165,
+          "timestamp": "2005-06-14 00:36:43",
+          "level": "FATAL",
+          "message": "data storage interrupt"
+        },
+        {
+          "log_id": 166,
+          "timestamp": "2005-06-14 00:38:02",
+          "level": "FATAL",
+          "message": "data storage interrupt"
+        },
+        {
+          "log_id": 167,
+          "timestamp": "2005-06-14 00:39:09",
+          "level": "FATAL",
+          "message": "data storage interrupt"
+        },
+        {
+          "log_id": 168,
+          "timestamp": "2005-06-14 00:39:38",
+          "level": "FATAL",
+          "message": "data storage interrupt"
+        },
+        {
+          "log_id": 169,
+          "timestamp": "2005-06-14 00:41:21",
+          "level": "FATAL",
+          "message": "data storage interrupt"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-04",
+    "title": "Error spike on APP",
+    "service": "APP",
+    "severity": "High",
+    "explanation": "Error spike on APP between 2005-11-21 19:00 and 2005-11-21 23:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%; new bad patterns 0 \u2192 1. Flagged by 3 detector(s): iforest, new_pattern, zscore. 6 line(s) in the window are scored as hard failures by the event scorer. Example (log 1777): \"ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41554, Connection timed out\". Status: confirmed incident (high severity, several detectors agree and failure lines are present).",
+    "evidence_log_ids": [
+      1777,
+      1783,
+      1778,
+      1780,
+      1782,
+      1784
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4636,
+        "observed": 0.8402,
+        "delta": 0.3766
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.95,
+    "status": "confirmed incident",
+    "anomaly_id": "A-04",
+    "window_start": "2005-11-21T19:00:00+00:00",
+    "window_end": "2005-11-21T23:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1777,
+          "timestamp": "2005-11-21 19:08:04",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41554, Connection timed out"
+        },
+        {
+          "log_id": 1783,
+          "timestamp": "2005-11-21 22:47:03",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41060, Connection timed out"
+        },
+        {
+          "log_id": 1778,
+          "timestamp": "2005-11-21 21:40:58",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52839, Connection reset by peer"
+        },
+        {
+          "log_id": 1780,
+          "timestamp": "2005-11-21 21:41:44",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:52930, Connection reset by peer"
+        },
+        {
+          "log_id": 1782,
+          "timestamp": "2005-11-21 21:42:22",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:53387, Connection reset by peer"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-05",
+    "title": "Error spike on DISCOVERY",
+    "service": "DISCOVERY",
+    "severity": "High",
+    "explanation": "Error spike on DISCOVERY between 2005-08-04 17:00 and 2005-08-04 23:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%; new bad patterns 0 \u2192 1. Flagged by 3 detector(s): iforest, new_pattern, zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1218): \"Node card is not fully functional\". Status: confirmed incident (high severity, several detectors agree and failure lines are present).",
+    "evidence_log_ids": [
+      1218,
+      1216,
+      1219,
+      1217
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4704,
+        "observed": 0.7155,
+        "delta": 0.245
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.93,
+    "status": "confirmed incident",
+    "anomaly_id": "A-05",
+    "window_start": "2005-08-04T17:00:00+00:00",
+    "window_end": "2005-08-04T23:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1218,
+          "timestamp": "2005-08-04 17:58:22",
+          "level": "WARN",
+          "message": "Node card is not fully functional"
+        },
+        {
+          "log_id": 1216,
+          "timestamp": "2005-08-04 17:27:46",
+          "level": "ERROR",
+          "message": "Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD IS NOT ASSERTED. PGOOD ERROR LATCH IS ACTIVE. MPGOOD IS NOT OK. MPGOOD ERROR LATCH IS ACTIVE. The 2.5 volt rail is OK. The 1.5 volt rail is OK."
+        },
+        {
+          "log_id": 1219,
+          "timestamp": "2005-08-04 19:26:58",
+          "level": "ERROR",
+          "message": "Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD IS NOT ASSERTED. PGOOD ERROR LATCH IS ACTIVE. MPGOOD IS NOT OK. MPGOOD ERROR LATCH IS ACTIVE. The 2.5 volt rail is OK. The 1.5 volt rail is OK."
+        },
+        {
+          "log_id": 1217,
+          "timestamp": "2005-08-04 17:33:53",
+          "level": "INFO",
+          "message": "Node card VPD check: U01 node in processor card slot J14 do not match. VPD ecid 074C04C10F7BFFFF08051AE08ED2, found 04C180A5D12FFFFF05081BD088E2"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-06",
+    "title": "Error spike on KERNEL",
+    "service": "KERNEL",
+    "severity": "High",
+    "explanation": "Error spike on KERNEL between 2005-07-11 21:00 and 2005-07-11 22:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%; new bad patterns 0 \u2192 1. Flagged by 3 detector(s): iforest, new_pattern, zscore. 2 line(s) in the window are scored as hard failures by the event scorer. Example (log 822): \"rts panic! - stopping execution\". Status: confirmed incident (high severity, several detectors agree and failure lines are present).",
+    "evidence_log_ids": [
+      822,
+      823
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8118,
+        "delta": 0.3998
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.93,
+    "status": "confirmed incident",
+    "anomaly_id": "A-06",
+    "window_start": "2005-07-11T21:00:00+00:00",
+    "window_end": "2005-07-11T22:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 822,
+          "timestamp": "2005-07-11 21:03:37",
+          "level": "FATAL",
+          "message": "rts panic! - stopping execution"
+        },
+        {
+          "log_id": 823,
+          "timestamp": "2005-07-11 21:03:39",
+          "level": "FATAL",
+          "message": "rts panic! - stopping execution"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-07",
+    "title": "Error spike on KERNEL",
+    "service": "KERNEL",
+    "severity": "High",
+    "explanation": "Error spike on KERNEL between 2005-08-16 04:00 and 2005-08-16 05:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%; new bad patterns 0 \u2192 1. Flagged by 3 detector(s): iforest, new_pattern, zscore. 2 line(s) in the window are scored as hard failures by the event scorer. Example (log 1258): \"rts: kernel terminated for reason 1003\". Status: confirmed incident (high severity, several detectors agree and failure lines are present).",
+    "evidence_log_ids": [
+      1258,
+      1259
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8118,
+        "delta": 0.3998
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.93,
+    "status": "confirmed incident",
+    "anomaly_id": "A-07",
+    "window_start": "2005-08-16T04:00:00+00:00",
+    "window_end": "2005-08-16T05:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1258,
+          "timestamp": "2005-08-16 04:45:19",
+          "level": "FATAL",
+          "message": "rts: kernel terminated for reason 1003"
+        },
+        {
+          "log_id": 1259,
+          "timestamp": "2005-08-16 04:45:40",
+          "level": "FATAL",
+          "message": "rts: kernel terminated for reason 1004"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-08",
+    "title": "Error spike on KERNEL",
+    "service": "KERNEL",
+    "severity": "High",
+    "explanation": "Error spike on KERNEL between 2005-09-01 05:00 and 2005-09-01 06:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%; new bad patterns 0 \u2192 1. Flagged by 3 detector(s): iforest, new_pattern, zscore. 2 line(s) in the window are scored as hard failures by the event scorer. Example (log 1376): \"Lustre mount FAILED : bglio559 : point /p/gb1\". Status: confirmed incident (high severity, several detectors agree and failure lines are present).",
+    "evidence_log_ids": [
+      1376,
+      1377
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8118,
+        "delta": 0.3998
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.93,
+    "status": "confirmed incident",
+    "anomaly_id": "A-08",
+    "window_start": "2005-09-01T05:00:00+00:00",
+    "window_end": "2005-09-01T06:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1376,
+          "timestamp": "2005-09-01 05:29:53",
+          "level": "FATAL",
+          "message": "Lustre mount FAILED : bglio559 : point /p/gb1"
+        },
+        {
+          "log_id": 1377,
+          "timestamp": "2005-09-01 05:30:43",
+          "level": "FATAL",
+          "message": "Lustre mount FAILED : bglio344 : point /p/gb1"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-09",
+    "title": "Timeout burst on KERNEL",
+    "service": "KERNEL",
+    "severity": "High",
+    "explanation": "Timeout burst on KERNEL between 2005-11-21 12:00 and 2005-11-21 15:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%; new bad patterns 0 \u2192 1; timeouts 0 \u2192 4. Flagged by 2 detector(s): new_pattern, zscore. 5 line(s) in the window are scored as hard failures by the event scorer. Example (log 1767): \"Lustre mount FAILED : bglio78 : block_id : location\". Status: confirmed incident (high severity, several detectors agree and failure lines are present).",
+    "evidence_log_ids": [
+      1767,
+      1772,
+      1771,
+      1770,
+      1769
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "timeouts": {
+        "baseline": 0.0,
+        "observed": 4.0,
+        "delta": 4.0
+      }
+    },
+    "recommended_action": "Check the downstream dependency the timeouts point to (connection pool, network path, storage) and compare its latency for the same window.",
+    "confidence": 0.83,
+    "status": "confirmed incident",
+    "anomaly_id": "A-09",
+    "window_start": "2005-11-21T12:00:00+00:00",
+    "window_end": "2005-11-21T15:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1767,
+          "timestamp": "2005-11-21 12:23:18",
+          "level": "FATAL",
+          "message": "Lustre mount FAILED : bglio78 : block_id : location"
+        },
+        {
+          "log_id": 1772,
+          "timestamp": "2005-11-21 14:57:50",
+          "level": "INFO",
+          "message": "MACHINE CHECK DCR read timeout (mc=e08x iar 0x00000000 lr 0xc00045a4)"
+        },
+        {
+          "log_id": 1771,
+          "timestamp": "2005-11-21 14:56:03",
+          "level": "INFO",
+          "message": "MACHINE CHECK DCR read timeout (mc=e08x iar 0x00000000 lr 0xc00045a4)"
+        },
+        {
+          "log_id": 1770,
+          "timestamp": "2005-11-21 14:48:15",
+          "level": "INFO",
+          "message": "MACHINE CHECK DCR read timeout (mc=e08x iar 0x00000000 lr 0xc00045a4)"
+        },
+        {
+          "log_id": 1769,
+          "timestamp": "2005-11-21 14:41:29",
+          "level": "INFO",
+          "message": "MACHINE CHECK DCR read timeout (mc=e08x iar 0x00000000 lr 0xc00045a4)"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-10",
+    "title": "Error spike on HARDWARE",
+    "service": "HARDWARE",
+    "severity": "High",
+    "explanation": "Error spike on HARDWARE between 2005-08-02 23:00 and 2005-08-03 00:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%; new bad patterns 0 \u2192 1. Flagged by 3 detector(s): iforest, new_pattern, zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1201): \"NodeCard is not fully functional\". Status: confirmed incident (high severity, several detectors agree and failure lines are present).",
+    "evidence_log_ids": [
+      1201
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4952,
+        "observed": 0.5196,
+        "delta": 0.0244
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.92,
+    "status": "confirmed incident",
+    "anomaly_id": "A-10",
+    "window_start": "2005-08-02T23:00:00+00:00",
+    "window_end": "2005-08-03T00:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1201,
+          "timestamp": "2005-08-02 23:39:14",
+          "level": "ERROR",
+          "message": "NodeCard is not fully functional"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-11",
+    "title": "Error spike on KERNEL",
+    "service": "KERNEL",
+    "severity": "High",
+    "explanation": "Error spike on KERNEL between 2005-09-02 19:00 and 2005-09-02 21:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 2 detector(s): iforest, zscore. 3 line(s) in the window are scored as hard failures by the event scorer. Example (log 1380): \"Lustre mount FAILED : bglio46 : point /p/gb1\". Status: confirmed incident (high severity, several detectors agree and failure lines are present).",
+    "evidence_log_ids": [
+      1380,
+      1381,
+      1382
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8118,
+        "delta": 0.3998
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.81,
+    "status": "confirmed incident",
+    "anomaly_id": "A-11",
+    "window_start": "2005-09-02T19:00:00+00:00",
+    "window_end": "2005-09-02T21:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1380,
+          "timestamp": "2005-09-02 19:40:43",
+          "level": "FATAL",
+          "message": "Lustre mount FAILED : bglio46 : point /p/gb1"
+        },
+        {
+          "log_id": 1381,
+          "timestamp": "2005-09-02 20:24:02",
+          "level": "FATAL",
+          "message": "Lustre mount FAILED : bglio136 : point /p/gb1"
+        },
+        {
+          "log_id": 1382,
+          "timestamp": "2005-09-02 20:52:25",
+          "level": "FATAL",
+          "message": "Lustre mount FAILED : bglio75 : point /p/gb1"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-12",
+    "title": "Error spike on KERNEL",
+    "service": "KERNEL",
+    "severity": "High",
+    "explanation": "Error spike on KERNEL between 2005-11-15 02:00 and 2005-11-15 03:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 2 detector(s): iforest, zscore. 3 line(s) in the window are scored as hard failures by the event scorer. Example (log 1748): \"Error receiving packet on tree network, expecting type 57 instead of type 3 (softheader=00ce22e8 e6200003 00000002 00000000) PSR0=00001f01 P\". Status: confirmed incident (high severity, several detectors agree and failure lines are present).",
+    "evidence_log_ids": [
+      1748,
+      1749,
+      1747
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8152,
+        "delta": 0.4031
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.81,
+    "status": "confirmed incident",
+    "anomaly_id": "A-12",
+    "window_start": "2005-11-15T02:00:00+00:00",
+    "window_end": "2005-11-15T03:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1748,
+          "timestamp": "2005-11-15 02:25:41",
+          "level": "FATAL",
+          "message": "Error receiving packet on tree network, expecting type 57 instead of type 3 (softheader=00ce22e8 e6200003 00000002 00000000) PSR0=00001f01 PSR1=00000000 PRXF=00000002 PIXF=00000007"
+        },
+        {
+          "log_id": 1749,
+          "timestamp": "2005-11-15 02:25:42",
+          "level": "FATAL",
+          "message": "Error receiving packet on tree network, expecting type 57 instead of type 3 (softheader=00ce22e8 e6200003 00000002 00000000) PSR0=20021f01 PSR1=00000000 PRXF=00000002 PIXF=00000007"
+        },
+        {
+          "log_id": 1747,
+          "timestamp": "2005-11-15 02:25:23",
+          "level": "FATAL",
+          "message": "rts: kernel terminated for reason 1004"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-13",
+    "title": "Error spike on DISCOVERY",
+    "service": "DISCOVERY",
+    "severity": "High",
+    "explanation": "Error spike on DISCOVERY between 2005-08-09 17:00 and 2005-08-09 19:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 2 detector(s): iforest, zscore. 2 line(s) in the window are scored as hard failures by the event scorer. Example (log 1227): \"Node card is not fully functional\". Status: confirmed incident (high severity, several detectors agree and failure lines are present).",
+    "evidence_log_ids": [
+      1227,
+      1229,
+      1225,
+      1226,
+      1228,
+      1230
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4704,
+        "observed": 0.7309,
+        "delta": 0.2605
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.8,
+    "status": "confirmed incident",
+    "anomaly_id": "A-13",
+    "window_start": "2005-08-09T17:00:00+00:00",
+    "window_end": "2005-08-09T19:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1227,
+          "timestamp": "2005-08-09 17:40:46",
+          "level": "WARN",
+          "message": "Node card is not fully functional"
+        },
+        {
+          "log_id": 1229,
+          "timestamp": "2005-08-09 17:53:17",
+          "level": "WARN",
+          "message": "Node card is not fully functional"
+        },
+        {
+          "log_id": 1225,
+          "timestamp": "2005-08-09 17:30:12",
+          "level": "ERROR",
+          "message": "Can not get assembly information for node card"
+        },
+        {
+          "log_id": 1226,
+          "timestamp": "2005-08-09 17:31:19",
+          "level": "ERROR",
+          "message": "Can not get assembly information for node card"
+        },
+        {
+          "log_id": 1228,
+          "timestamp": "2005-08-09 17:47:52",
+          "level": "ERROR",
+          "message": "Can not get assembly information for node card"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-14",
+    "title": "Log volume change (possible outage) on KERNEL",
+    "service": "KERNEL",
+    "severity": "High",
+    "explanation": "Log volume change (possible outage) on KERNEL between 2005-08-28 09:00 and 2005-08-28 11:00 UTC. Measured change against the service baseline: logs 0 \u2192 23. Flagged by 2 detector(s): iforest, zscore. 2 line(s) in the window are scored as hard failures by the event scorer. Example (log 1370): \"NFS Mount failed on bglio716, slept 15 seconds, retrying (1)\". Status: confirmed incident (high severity, several detectors agree and failure lines are present).",
+    "evidence_log_ids": [
+      1370,
+      1371
+    ],
+    "metric_delta": {
+      "logs": {
+        "baseline": 0.0,
+        "observed": 23.0,
+        "delta": 23.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.7841,
+        "delta": 0.372
+      }
+    },
+    "recommended_action": "Confirm the service is still running and reporting; a drop in logs can mean an outage or a broken log shipper, a jump can mean a retry loop.",
+    "confidence": 0.8,
+    "status": "confirmed incident",
+    "anomaly_id": "A-14",
+    "window_start": "2005-08-28T09:00:00+00:00",
+    "window_end": "2005-08-28T11:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1370,
+          "timestamp": "2005-08-28 10:35:58",
+          "level": "INFO",
+          "message": "NFS Mount failed on bglio716, slept 15 seconds, retrying (1)"
+        },
+        {
+          "log_id": 1371,
+          "timestamp": "2005-08-28 10:36:01",
+          "level": "INFO",
+          "message": "NFS Mount failed on bglio91, slept 15 seconds, retrying (1)"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-15",
+    "title": "Error spike on KERNEL",
+    "service": "KERNEL",
+    "severity": "High",
+    "explanation": "Error spike on KERNEL between 2005-10-28 19:00 and 2005-10-28 21:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%; new bad patterns 0 \u2192 1. Flagged by 2 detector(s): new_pattern, zscore. 2 line(s) in the window are scored as hard failures by the event scorer. Example (log 1520): \"Error receiving packet on tree network, expecting type 57 instead of type 3 (softheader=0064588e 8aff0003 00000002 00000000) PSR0=00001f01 P\". Status: confirmed incident (high severity, several detectors agree and failure lines are present).",
+    "evidence_log_ids": [
+      1520,
+      1519
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.8,
+    "status": "confirmed incident",
+    "anomaly_id": "A-15",
+    "window_start": "2005-10-28T19:00:00+00:00",
+    "window_end": "2005-10-28T21:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1520,
+          "timestamp": "2005-10-28 20:00:11",
+          "level": "FATAL",
+          "message": "Error receiving packet on tree network, expecting type 57 instead of type 3 (softheader=0064588e 8aff0003 00000002 00000000) PSR0=00001f01 PSR1=00000000 PRXF=00000002 PIXF=00000007"
+        },
+        {
+          "log_id": 1519,
+          "timestamp": "2005-10-28 19:59:40",
+          "level": "FATAL",
+          "message": "rts: kernel terminated for reason 1004"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-16",
+    "title": "Error spike on APP",
+    "service": "APP",
+    "severity": "High",
+    "explanation": "Error spike on APP between 2005-09-12 15:00 and 2005-09-12 16:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 2 detector(s): iforest, zscore. 2 line(s) in the window are scored as hard failures by the event scorer. Example (log 1400): \"ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:41304: Link has been severed\". Status: confirmed incident (high severity, several detectors agree and failure lines are present).",
+    "evidence_log_ids": [
+      1400,
+      1401
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4636,
+        "observed": 0.8309,
+        "delta": 0.3673
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.8,
+    "status": "confirmed incident",
+    "anomaly_id": "A-16",
+    "window_start": "2005-09-12T15:00:00+00:00",
+    "window_end": "2005-09-12T16:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1400,
+          "timestamp": "2005-09-12 15:31:43",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:41304: Link has been severed"
+        },
+        {
+          "log_id": 1401,
+          "timestamp": "2005-09-12 15:31:46",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:41217: Link has been severed"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-17",
+    "title": "Error spike on APP",
+    "service": "APP",
+    "severity": "High",
+    "explanation": "Error spike on APP between 2005-12-13 17:00 and 2005-12-13 18:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 2 detector(s): iforest, zscore. 2 line(s) in the window are scored as hard failures by the event scorer. Example (log 1973): \"ciod: Error reading message prefix on CioStream socket to 172.16.96.116:55929, Link has been severed\". Status: confirmed incident (high severity, several detectors agree and failure lines are present).",
+    "evidence_log_ids": [
+      1973,
+      1974
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4636,
+        "observed": 0.8309,
+        "delta": 0.3673
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.8,
+    "status": "confirmed incident",
+    "anomaly_id": "A-17",
+    "window_start": "2005-12-13T17:00:00+00:00",
+    "window_end": "2005-12-13T18:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1973,
+          "timestamp": "2005-12-13 17:52:35",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:55929, Link has been severed"
+        },
+        {
+          "log_id": 1974,
+          "timestamp": "2005-12-13 17:53:18",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:56170, Link has been severed"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-18",
+    "title": "Error spike on APP",
+    "service": "APP",
+    "severity": "High",
+    "explanation": "Error spike on APP between 2005-12-15 07:00 and 2005-12-15 08:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 2 detector(s): iforest, zscore. 2 line(s) in the window are scored as hard failures by the event scorer. Example (log 1980): \"ciod: Error reading message prefix on CioStream socket to 172.16.96.116:49934, Link has been severed\". Status: confirmed incident (high severity, several detectors agree and failure lines are present).",
+    "evidence_log_ids": [
+      1980,
+      1981
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4636,
+        "observed": 0.8309,
+        "delta": 0.3673
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.8,
+    "status": "confirmed incident",
+    "anomaly_id": "A-18",
+    "window_start": "2005-12-15T07:00:00+00:00",
+    "window_end": "2005-12-15T08:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1980,
+          "timestamp": "2005-12-15 07:16:21",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:49934, Link has been severed"
+        },
+        {
+          "log_id": 1981,
+          "timestamp": "2005-12-15 07:16:59",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:50288, Link has been severed"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-19",
+    "title": "Error spike on KERNEL",
+    "service": "KERNEL",
+    "severity": "High",
+    "explanation": "Error spike on KERNEL between 2005-11-16 03:00 and 2005-11-16 04:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 2 detector(s): iforest, zscore. 2 line(s) in the window are scored as hard failures by the event scorer. Example (log 1757): \"Error receiving packet on tree network, expecting type 57 instead of type 3 (softheader=009756d5 8bfa0003 00000002 00000000) PSR0=20021f01 P\". Status: confirmed incident (high severity, several detectors agree and failure lines are present).",
+    "evidence_log_ids": [
+      1757,
+      1756
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "multivariate": {
+        "baseline": 0.4121,
+        "observed": 0.8118,
+        "delta": 0.3998
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.8,
+    "status": "confirmed incident",
+    "anomaly_id": "A-19",
+    "window_start": "2005-11-16T03:00:00+00:00",
+    "window_end": "2005-11-16T04:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1757,
+          "timestamp": "2005-11-16 03:21:18",
+          "level": "FATAL",
+          "message": "Error receiving packet on tree network, expecting type 57 instead of type 3 (softheader=009756d5 8bfa0003 00000002 00000000) PSR0=20021f01 PSR1=00000000 PRXF=00000002 PIXF=00000007"
+        },
+        {
+          "log_id": 1756,
+          "timestamp": "2005-11-16 03:19:28",
+          "level": "FATAL",
+          "message": "rts: kernel terminated for reason 1004"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-20",
+    "title": "Error spike on KERNEL",
+    "service": "KERNEL",
+    "severity": "High",
+    "explanation": "Error spike on KERNEL between 2005-07-18 22:00 and 2005-07-19 00:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%; new bad patterns 0 \u2192 1. Flagged by 2 detector(s): new_pattern, zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1029): \"rts: kernel terminated for reason 1001rts: bad message header: invalid cpu, type=42315, cpu=105, index=1207960804, total=2691015\". Status: confirmed incident (high severity, several detectors agree and failure lines are present).",
+    "evidence_log_ids": [
+      1029,
+      1030
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.8,
+    "status": "confirmed incident",
+    "anomaly_id": "A-20",
+    "window_start": "2005-07-18T22:00:00+00:00",
+    "window_end": "2005-07-19T00:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1029,
+          "timestamp": "2005-07-18 22:53:26",
+          "level": "FATAL",
+          "message": "rts: kernel terminated for reason 1001rts: bad message header: invalid cpu, type=42315, cpu=105, index=1207960804, total=2691015"
+        },
+        {
+          "log_id": 1030,
+          "timestamp": "2005-07-18 23:02:26",
+          "level": "FATAL",
+          "message": "debug wait enable.................0"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-21",
+    "title": "Error spike on KERNEL",
+    "service": "KERNEL",
+    "severity": "High",
+    "explanation": "Error spike on KERNEL between 2005-12-04 18:00 and 2005-12-04 21:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%; new bad patterns 0 \u2192 1. Flagged by 2 detector(s): new_pattern, zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1946): \"Lustre mount FAILED : bglio617 : block_id : location\". Status: confirmed incident (high severity, several detectors agree and failure lines are present).",
+    "evidence_log_ids": [
+      1946,
+      1945
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.8,
+    "status": "confirmed incident",
+    "anomaly_id": "A-21",
+    "window_start": "2005-12-04T18:00:00+00:00",
+    "window_end": "2005-12-04T21:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1946,
+          "timestamp": "2005-12-04 20:05:37",
+          "level": "FATAL",
+          "message": "Lustre mount FAILED : bglio617 : block_id : location"
+        },
+        {
+          "log_id": 1945,
+          "timestamp": "2005-12-04 18:31:27",
+          "level": "FATAL",
+          "message": "minus normalized number..................0"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-22",
+    "title": "Error spike on APP",
+    "service": "APP",
+    "severity": "Medium",
+    "explanation": "Error spike on APP between 2005-08-15 02:00 and 2005-08-15 03:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%; new bad patterns 0 \u2192 1. Flagged by 2 detector(s): new_pattern, zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1256): \"ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:42213: Link has been severed\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      1256
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.8,
+    "status": "detected anomaly",
+    "anomaly_id": "A-22",
+    "window_start": "2005-08-15T02:00:00+00:00",
+    "window_end": "2005-08-15T03:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1256,
+          "timestamp": "2005-08-15 02:02:39",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:42213: Link has been severed"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-23",
+    "title": "Error spike on APP",
+    "service": "APP",
+    "severity": "Medium",
+    "explanation": "Error spike on APP between 2005-12-12 03:00 and 2005-12-12 04:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%; new bad patterns 0 \u2192 1. Flagged by 2 detector(s): new_pattern, zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1972): \"ciod: LOGIN chdir(/p/gb1/stella/RAPTOR/2183) failed: Input/output error\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      1972
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.8,
+    "status": "detected anomaly",
+    "anomaly_id": "A-23",
+    "window_start": "2005-12-12T03:00:00+00:00",
+    "window_end": "2005-12-12T04:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1972,
+          "timestamp": "2005-12-12 03:19:09",
+          "level": "FATAL",
+          "message": "ciod: LOGIN chdir(/p/gb1/stella/RAPTOR/2183) failed: Input/output error"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-24",
+    "title": "Error spike on KERNEL",
+    "service": "KERNEL",
+    "severity": "Medium",
+    "explanation": "Error spike on KERNEL between 2005-08-09 19:00 and 2005-08-09 20:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%; new bad patterns 0 \u2192 1. Flagged by 2 detector(s): new_pattern, zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1231): \"rts tree/torus link training failed: wanted: B C X+ X- Y+ Y- Z+ Z- got: B C X- Y- Z+ Z-\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      1231
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.8,
+    "status": "detected anomaly",
+    "anomaly_id": "A-24",
+    "window_start": "2005-08-09T19:00:00+00:00",
+    "window_end": "2005-08-09T20:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1231,
+          "timestamp": "2005-08-09 19:09:32",
+          "level": "FATAL",
+          "message": "rts tree/torus link training failed: wanted: B C X+ X- Y+ Y- Z+ Z- got: B C X- Y- Z+ Z-"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-25",
+    "title": "Crash / restart on HARDWARE",
+    "service": "HARDWARE",
+    "severity": "Medium",
+    "explanation": "Crash / restart on HARDWARE between 2005-08-05 17:00 and 2005-08-05 18:00 UTC. Measured change against the service baseline: new bad patterns 0 \u2192 1; restarts 0 \u2192 1. Flagged by 3 detector(s): iforest, new_pattern, threshold. Example (log 1223): \"PrepareForService shutting down NodeCard(mLctn(R25-M1-N2), mCardSernum(203231503833343000000000594c31304b34333431303158), mLp(FF:F2:9F:16:CF\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      1223
+    ],
+    "metric_delta": {
+      "multivariate": {
+        "baseline": 0.4952,
+        "observed": 0.5357,
+        "delta": 0.0405
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "restarts": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Check the restart reason (exit code, OOM killer, kernel panic) on the affected nodes and whether the process recovered; hold deployments to this service until the cause is known.",
+    "confidence": 0.7,
+    "status": "detected anomaly",
+    "anomaly_id": "A-32",
+    "window_start": "2005-08-05T17:00:00+00:00",
+    "window_end": "2005-08-05T18:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1223,
+          "timestamp": "2005-08-05 17:23:13",
+          "level": "WARN",
+          "message": "PrepareForService shutting down NodeCard(mLctn(R25-M1-N2), mCardSernum(203231503833343000000000594c31304b34333431303158), mLp(FF:F2:9F:16:CF:0F:00:0D:60:E9:30:F0), mIp(10.2.2.80), mType(4)) as part of Service Action 310"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-26",
+    "title": "Crash / restart on HARDWARE",
+    "service": "HARDWARE",
+    "severity": "Medium",
+    "explanation": "Crash / restart on HARDWARE between 2005-12-03 17:00 and 2005-12-03 18:00 UTC. Measured change against the service baseline: new bad patterns 0 \u2192 1; restarts 0 \u2192 1. Flagged by 3 detector(s): iforest, new_pattern, threshold. Example (log 1933): \"PrepareForService shutting down Node card(mLctn(R10-M1-N2), mCardSernum(203231503833343000000000594c31304b34323934303257), mLp(FF:F2:9F:16:E\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      1933
+    ],
+    "metric_delta": {
+      "multivariate": {
+        "baseline": 0.4952,
+        "observed": 0.5357,
+        "delta": 0.0405
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      },
+      "restarts": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Check the restart reason (exit code, OOM killer, kernel panic) on the affected nodes and whether the process recovered; hold deployments to this service until the cause is known.",
+    "confidence": 0.7,
+    "status": "detected anomaly",
+    "anomaly_id": "A-33",
+    "window_start": "2005-12-03T17:00:00+00:00",
+    "window_end": "2005-12-03T18:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1933,
+          "timestamp": "2005-12-03 17:29:59",
+          "level": "WARN",
+          "message": "PrepareForService shutting down Node card(mLctn(R10-M1-N2), mCardSernum(203231503833343000000000594c31304b34323934303257), mLp(FF:F2:9F:16:E0:DA:00:0D:60:E9:1F:25), mIp(10.1.1.164), mType(4)) as part of Service Action 648"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-27",
+    "title": "Error spike on APP",
+    "service": "APP",
+    "severity": "Medium",
+    "explanation": "Error spike on APP between 2005-06-20 23:00 and 2005-06-21 03:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 1 detector(s): zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 362): \"ciod: Error creating node map from file /p/gb2/cabot/miranda/newmaps/8k_128x64x1_8x4x4.map: No child processes\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      362,
+      361
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.67,
+    "status": "detected anomaly",
+    "anomaly_id": "A-36",
+    "window_start": "2005-06-20T23:00:00+00:00",
+    "window_end": "2005-06-21T03:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 362,
+          "timestamp": "2005-06-21 02:04:15",
+          "level": "FATAL",
+          "message": "ciod: Error creating node map from file /p/gb2/cabot/miranda/newmaps/8k_128x64x1_8x4x4.map: No child processes"
+        },
+        {
+          "log_id": 361,
+          "timestamp": "2005-06-20 23:23:53",
+          "level": "FATAL",
+          "message": "ciod: Error loading /home/draeger/testQboxhang-nozerobytebug-nosleepyescomm: invalid or missing program image, No such file or directory"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-28",
+    "title": "New error pattern on DISCOVERY",
+    "service": "DISCOVERY",
+    "severity": "Medium",
+    "explanation": "New error pattern on DISCOVERY between 2005-06-28 16:00 and 2005-06-28 17:00 UTC. Measured change against the service baseline: new bad patterns 0 \u2192 1. Flagged by 2 detector(s): iforest, new_pattern. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 457): \"Node card is not fully functional\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      457
+    ],
+    "metric_delta": {
+      "multivariate": {
+        "baseline": 0.4704,
+        "observed": 0.6758,
+        "delta": 0.2053
+      },
+      "new_bad_patterns": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Read the new template and decide whether it is a new failure mode or an expected change (for example a new release); add it to the known-pattern list if it is benign.",
+    "confidence": 0.76,
+    "status": "detected anomaly",
+    "anomaly_id": "A-37",
+    "window_start": "2005-06-28T16:00:00+00:00",
+    "window_end": "2005-06-28T17:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 457,
+          "timestamp": "2005-06-28 16:53:39",
+          "level": "WARN",
+          "message": "Node card is not fully functional"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-29",
+    "title": "Error spike on APP",
+    "service": "APP",
+    "severity": "Low",
+    "explanation": "Error spike on APP between 2005-06-16 21:00 and 2005-06-16 22:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 1 detector(s): zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 345): \"ciod: failed to read message prefix on control stream (CioStream socket to 172.16.96.116:51706\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      345
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.65,
+    "status": "detected anomaly",
+    "anomaly_id": "A-71",
+    "window_start": "2005-06-16T21:00:00+00:00",
+    "window_end": "2005-06-16T22:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 345,
+          "timestamp": "2005-06-16 21:55:02",
+          "level": "FATAL",
+          "message": "ciod: failed to read message prefix on control stream (CioStream socket to 172.16.96.116:51706"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-30",
+    "title": "Error spike on APP",
+    "service": "APP",
+    "severity": "Low",
+    "explanation": "Error spike on APP between 2005-09-11 10:00 and 2005-09-11 11:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 1 detector(s): zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1398): \"ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:45713: Link has been severed\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      1398
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.65,
+    "status": "detected anomaly",
+    "anomaly_id": "A-72",
+    "window_start": "2005-09-11T10:00:00+00:00",
+    "window_end": "2005-09-11T11:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1398,
+          "timestamp": "2005-09-11 10:22:40",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:45713: Link has been severed"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-31",
+    "title": "Error spike on APP",
+    "service": "APP",
+    "severity": "Low",
+    "explanation": "Error spike on APP between 2005-09-15 15:00 and 2005-09-15 16:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 1 detector(s): zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1404): \"ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:37916: Link has been severed\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      1404
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.65,
+    "status": "detected anomaly",
+    "anomaly_id": "A-73",
+    "window_start": "2005-09-15T15:00:00+00:00",
+    "window_end": "2005-09-15T16:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1404,
+          "timestamp": "2005-09-15 15:28:31",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:37916: Link has been severed"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-32",
+    "title": "Error spike on APP",
+    "service": "APP",
+    "severity": "Low",
+    "explanation": "Error spike on APP between 2005-09-27 00:00 and 2005-09-27 01:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 1 detector(s): zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1464): \"ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:34903: Link has been severed\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      1464
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.65,
+    "status": "detected anomaly",
+    "anomaly_id": "A-74",
+    "window_start": "2005-09-27T00:00:00+00:00",
+    "window_end": "2005-09-27T01:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1464,
+          "timestamp": "2005-09-27 00:23:11",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:34903: Link has been severed"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-33",
+    "title": "Error spike on APP",
+    "service": "APP",
+    "severity": "Low",
+    "explanation": "Error spike on APP between 2005-10-06 11:00 and 2005-10-06 12:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 1 detector(s): zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1479): \"ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:53591: Link has been severed\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      1479
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.65,
+    "status": "detected anomaly",
+    "anomaly_id": "A-75",
+    "window_start": "2005-10-06T11:00:00+00:00",
+    "window_end": "2005-10-06T12:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1479,
+          "timestamp": "2005-10-06 11:24:48",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:53591: Link has been severed"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-34",
+    "title": "Error spike on APP",
+    "service": "APP",
+    "severity": "Low",
+    "explanation": "Error spike on APP between 2005-10-10 19:00 and 2005-10-10 20:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 1 detector(s): zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1485): \"ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:57673: Link has been severed\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      1485
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.65,
+    "status": "detected anomaly",
+    "anomaly_id": "A-76",
+    "window_start": "2005-10-10T19:00:00+00:00",
+    "window_end": "2005-10-10T20:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1485,
+          "timestamp": "2005-10-10 19:00:06",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:57673: Link has been severed"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-35",
+    "title": "Error spike on APP",
+    "service": "APP",
+    "severity": "Low",
+    "explanation": "Error spike on APP between 2005-10-16 22:00 and 2005-10-16 23:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 1 detector(s): zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1501): \"ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:47696: Link has been severed\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      1501
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.65,
+    "status": "detected anomaly",
+    "anomaly_id": "A-77",
+    "window_start": "2005-10-16T22:00:00+00:00",
+    "window_end": "2005-10-16T23:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1501,
+          "timestamp": "2005-10-16 22:24:36",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to 172.16.96.116:47696: Link has been severed"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-36",
+    "title": "Error spike on APP",
+    "service": "APP",
+    "severity": "Low",
+    "explanation": "Error spike on APP between 2005-11-24 17:00 and 2005-11-24 18:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 1 detector(s): zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1787): \"ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41534, Link has been severed\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      1787
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.65,
+    "status": "detected anomaly",
+    "anomaly_id": "A-78",
+    "window_start": "2005-11-24T17:00:00+00:00",
+    "window_end": "2005-11-24T18:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1787,
+          "timestamp": "2005-11-24 17:38:05",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41534, Link has been severed"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-37",
+    "title": "Error spike on APP",
+    "service": "APP",
+    "severity": "Low",
+    "explanation": "Error spike on APP between 2005-11-25 09:00 and 2005-11-25 10:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 1 detector(s): zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1789): \"ciod: Error reading message prefix on CioStream socket to 172.16.96.116:54780, Link has been severed\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      1789
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.65,
+    "status": "detected anomaly",
+    "anomaly_id": "A-79",
+    "window_start": "2005-11-25T09:00:00+00:00",
+    "window_end": "2005-11-25T10:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1789,
+          "timestamp": "2005-11-25 09:48:23",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:54780, Link has been severed"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-38",
+    "title": "Error spike on APP",
+    "service": "APP",
+    "severity": "Low",
+    "explanation": "Error spike on APP between 2005-11-26 12:00 and 2005-11-26 13:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 1 detector(s): zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1791): \"ciod: Error reading message prefix on CioStream socket to 172.16.96.116:60243, Link has been severed\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      1791
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.65,
+    "status": "detected anomaly",
+    "anomaly_id": "A-80",
+    "window_start": "2005-11-26T12:00:00+00:00",
+    "window_end": "2005-11-26T13:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1791,
+          "timestamp": "2005-11-26 12:48:53",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:60243, Link has been severed"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-39",
+    "title": "Error spike on APP",
+    "service": "APP",
+    "severity": "Low",
+    "explanation": "Error spike on APP between 2005-11-26 22:00 and 2005-11-26 23:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 1 detector(s): zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1794): \"ciod: Error reading message prefix on CioStream socket to 172.16.96.116:47189, Link has been severed\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      1794
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.65,
+    "status": "detected anomaly",
+    "anomaly_id": "A-81",
+    "window_start": "2005-11-26T22:00:00+00:00",
+    "window_end": "2005-11-26T23:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1794,
+          "timestamp": "2005-11-26 22:41:46",
+          "level": "FATAL",
+          "message": "ciod: Error reading message prefix on CioStream socket to 172.16.96.116:47189, Link has been severed"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-40",
+    "title": "Error spike on KERNEL",
+    "service": "KERNEL",
+    "severity": "Low",
+    "explanation": "Error spike on KERNEL between 2005-09-03 14:00 and 2005-09-03 15:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 1 detector(s): zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1386): \"Lustre mount FAILED : bglio736 : point /p/gb1\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      1386
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.65,
+    "status": "detected anomaly",
+    "anomaly_id": "A-82",
+    "window_start": "2005-09-03T14:00:00+00:00",
+    "window_end": "2005-09-03T15:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1386,
+          "timestamp": "2005-09-03 14:58:23",
+          "level": "FATAL",
+          "message": "Lustre mount FAILED : bglio736 : point /p/gb1"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-41",
+    "title": "Error spike on KERNEL",
+    "service": "KERNEL",
+    "severity": "Low",
+    "explanation": "Error spike on KERNEL between 2005-09-04 22:00 and 2005-09-04 23:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 1 detector(s): zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1389): \"Lustre mount FAILED : bglio336 : point /p/gb1\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      1389
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.65,
+    "status": "detected anomaly",
+    "anomaly_id": "A-83",
+    "window_start": "2005-09-04T22:00:00+00:00",
+    "window_end": "2005-09-04T23:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1389,
+          "timestamp": "2005-09-04 22:01:11",
+          "level": "FATAL",
+          "message": "Lustre mount FAILED : bglio336 : point /p/gb1"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-42",
+    "title": "Error spike on KERNEL",
+    "service": "KERNEL",
+    "severity": "Low",
+    "explanation": "Error spike on KERNEL between 2005-09-08 18:00 and 2005-09-08 19:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 1 detector(s): zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1391): \"Lustre mount FAILED : bglio23 : point /p/gb1\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      1391
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.65,
+    "status": "detected anomaly",
+    "anomaly_id": "A-84",
+    "window_start": "2005-09-08T18:00:00+00:00",
+    "window_end": "2005-09-08T19:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1391,
+          "timestamp": "2005-09-08 18:05:52",
+          "level": "FATAL",
+          "message": "Lustre mount FAILED : bglio23 : point /p/gb1"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-43",
+    "title": "Error spike on KERNEL",
+    "service": "KERNEL",
+    "severity": "Low",
+    "explanation": "Error spike on KERNEL between 2005-09-13 16:00 and 2005-09-13 17:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 1 detector(s): zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1403): \"Lustre mount FAILED : bglio388 : point /p/gb1\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      1403
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.65,
+    "status": "detected anomaly",
+    "anomaly_id": "A-85",
+    "window_start": "2005-09-13T16:00:00+00:00",
+    "window_end": "2005-09-13T17:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1403,
+          "timestamp": "2005-09-13 16:02:05",
+          "level": "FATAL",
+          "message": "Lustre mount FAILED : bglio388 : point /p/gb1"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-44",
+    "title": "Error spike on KERNEL",
+    "service": "KERNEL",
+    "severity": "Low",
+    "explanation": "Error spike on KERNEL between 2005-11-09 01:00 and 2005-11-09 02:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 1 detector(s): zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1718): \"Error receiving packet on tree network, expecting type 57 instead of type 3 (softheader=00589370 90990003 00000002 00000000) PSR0=00001f01 P\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      1718
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.65,
+    "status": "detected anomaly",
+    "anomaly_id": "A-86",
+    "window_start": "2005-11-09T01:00:00+00:00",
+    "window_end": "2005-11-09T02:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1718,
+          "timestamp": "2005-11-09 01:25:23",
+          "level": "FATAL",
+          "message": "Error receiving packet on tree network, expecting type 57 instead of type 3 (softheader=00589370 90990003 00000002 00000000) PSR0=00001f01 PSR1=00000000 PRXF=00000002 PIXF=00000007"
+        }
+      ]
+    }
+  },
+  {
+    "finding_id": "F-45",
+    "title": "Error spike on KERNEL",
+    "service": "KERNEL",
+    "severity": "Low",
+    "explanation": "Error spike on KERNEL between 2005-11-11 03:00 and 2005-11-11 04:00 UTC. Measured change against the service baseline: error rate 0.0% \u2192 100.0%. Flagged by 1 detector(s): zscore. 1 line(s) in the window are scored as hard failures by the event scorer. Example (log 1739): \"rts: kernel terminated for reason 1004\". Status: detected anomaly, not a confirmed incident; corroborate before escalating.",
+    "evidence_log_ids": [
+      1739
+    ],
+    "metric_delta": {
+      "error_rate": {
+        "baseline": 0.0,
+        "observed": 1.0,
+        "delta": 1.0
+      }
+    },
+    "recommended_action": "Open the evidence lines, group them by node and error template, and check whether one node or rack accounts for most of them before treating it as a service-wide problem.",
+    "confidence": 0.65,
+    "status": "detected anomaly",
+    "anomaly_id": "A-87",
+    "window_start": "2005-11-11T03:00:00+00:00",
+    "window_end": "2005-11-11T04:00:00+00:00",
+    "wording_source": "deterministic",
+    "verification": {
+      "passed": true,
+      "issues": [],
+      "missing_log_ids": [],
+      "evidence_lines": [
+        {
+          "log_id": 1739,
+          "timestamp": "2005-11-11 03:38:42",
+          "level": "FATAL",
+          "message": "rts: kernel terminated for reason 1004"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,134 @@
+{
+  "dataset": "bgl",
+  "raw_dir": "C:\\Users\\Ravi Raj Choubey\\OneDrive\\Desktop\\CSS_CHAPTER2\\project\\logpulse_2\\data\\raw\\bgl",
+  "bucket_minutes": 60,
+  "trace": [
+    {
+      "agent": "IngestionAgent",
+      "role": "Load raw logs, detect each format, parse and normalize them, discover templates with Drain3, store Parquet + DuckDB",
+      "at": "2026-12-07T10:30:17+00:00",
+      "seconds": 2.04,
+      "notes": [
+        "Read 2 files from bgl/",
+        "Parsed 2,000 events from 5 services (2005-06-03 22:42 \u2192 2006-01-03 15:13)",
+        "Kept 0 malformed or duplicate records aside for inspection; 0 stack-trace lines folded into their parent event",
+        "Drain3 (sim_th=0.5, depth=4): 105 templates",
+        "Template grouping accuracy against the official template list: 97.8%"
+      ]
+    },
+    {
+      "agent": "PatternAnalysisAgent",
+      "role": "Summarise log templates: most frequent, rare, newly appearing and bursting patterns",
+      "at": "2026-12-07T10:30:17+00:00",
+      "seconds": 0.56,
+      "notes": [
+        "105 templates: 46 rare, 52 first seen late in the period, 16 template bursts"
+      ]
+    },
+    {
+      "agent": "LogAnalysisAgent",
+      "role": "Compute baselines, detect unusual patterns and early-warning signals, score every line, back each finding with evidence",
+      "at": "2026-12-07T10:30:51+00:00",
+      "seconds": 33.43,
+      "notes": [
+        "Computed 25,650 service \u00d7 60-min baseline buckets (volume, error rate, latency, CPU, memory)",
+        "Window detectors raised 293 signals: zscore=163, iforest=82, new_pattern=31, threshold=17",
+        "Merged into 114 anomaly windows (21 high severity)",
+        "Event scorer flagged 169 of 2,000 lines as alerts",
+        "Against the dataset's own labels (143 alert lines): precision 85%, recall 100%, F1 0.92 (full sample)",
+        "Held-out later half: precision 66%, recall 100%, F1 0.80, false-positive rate 2.5%"
+      ]
+    },
+    {
+      "agent": "AnomalyAnalysisAgent",
+      "role": "Incident intelligence: explain each suspicious anomaly from its facts and recommend an action",
+      "at": "2026-12-07T10:30:51+00:00",
+      "seconds": 0.55,
+      "notes": [
+        "Built fact sheets for 45 non-benign anomalies (21 confirmed incidents)",
+        "Wording: deterministic offline templates (no ANTHROPIC_API_KEY set (offline wording used))"
+      ]
+    },
+    {
+      "agent": "EvidenceVerificationAgent",
+      "role": "Verify every finding: log ids exist, numbers and quotes come from the facts, no unsupported claims",
+      "at": "2026-12-07T10:30:51+00:00",
+      "seconds": 0.24,
+      "notes": [
+        "Verified 45 findings: 45 passed all evidence checks, 0 generated texts rejected, 0 unknown log ids dropped"
+      ]
+    }
+  ],
+  "ingest_stats": {
+    "files": {
+      "BGL_2k.log": {
+        "kind": "logs",
+        "records": 2000,
+        "formats": {
+          "bgl": 2000
+        }
+      },
+      "BGL_templates.csv": {
+        "kind": "template list (csv)",
+        "records": 377
+      }
+    },
+    "blank": 0,
+    "unparsed": 0,
+    "continuation": 0,
+    "unparsed_samples": [],
+    "bad_timestamp": 0,
+    "duplicates_removed": 0,
+    "records_in": 2000,
+    "events_out": 2000,
+    "vocab_matched": 2000,
+    "drain_grouping_accuracy": 0.978,
+    "n_templates": 105,
+    "time_range": [
+      "2005-06-03 22:42:50+00:00",
+      "2006-01-03 15:13:09+00:00"
+    ],
+    "services": [
+      "APP",
+      "DISCOVERY",
+      "HARDWARE",
+      "KERNEL",
+      "MMCS"
+    ],
+    "malformed_records": 0,
+    "label_column": "first field of each line ('-' = normal, otherwise alert category)"
+  },
+  "template_engine": "Drain3 (sim_th=0.5, depth=4)",
+  "findings": {
+    "markdown_path": "C:\\Users\\Ravi Raj Choubey\\OneDrive\\Desktop\\CSS_CHAPTER2\\project\\logpulse_2\\reports\\bgl\\findings.md",
+    "json_path": "C:\\Users\\Ravi Raj Choubey\\OneDrive\\Desktop\\CSS_CHAPTER2\\project\\logpulse_2\\reports\\bgl\\findings.json",
+    "n_anomalies": 114,
+    "n_high_medium": 37,
+    "top_services": [
+      "KERNEL",
+      "APP",
+      "DISCOVERY",
+      "HARDWARE",
+      "MMCS"
+    ]
+  },
+  "patterns": {
+    "n_templates": 105,
+    "engine": "Drain3 (sim_th=0.5, depth=4)",
+    "grouping_accuracy": 0.978
+  },
+  "verification": {
+    "findings": 45,
+    "passed": 45,
+    "generated_wording_rejected": 0,
+    "unknown_log_ids_dropped": 0,
+    "confirmed_incidents": 21,
+    "path": "C:\\Users\\Ravi Raj Choubey\\OneDrive\\Desktop\\CSS_CHAPTER2\\project\\logpulse_2\\reports\\bgl\\day1_insights.json"
+  },
+  "llm": {
+    "enabled": false,
+    "model": null,
+    "reason": "no ANTHROPIC_API_KEY set (offline wording used)"
+  },
+  "orchestrator": "langgraph"
+}

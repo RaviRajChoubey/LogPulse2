@@ -1,0 +1,28 @@
+# LogPulse settings. Values here override the defaults in logpulse/config.py.
+
+[datasets.bgl]
+title = "BGL – Blue Gene/L supercomputer"
+bucket_minutes = 60          # the 2k sample is sparse (2,000 lines over 7 months)
+
+[datasets.synthetic]
+title = "Synthetic microservices (demo)"
+bucket_minutes = 5
+
+[templates]
+drain_sim_th = 0.5           # chosen by grouping accuracy on BGL (see README, "Algorithms and why")
+drain_depth = 4
+
+[detection]
+rolling_baseline_buckets = 24
+z_threshold = 4.0
+trend_buckets = 6
+iforest_contamination = 0.01
+episode_gap_buckets = 2
+event_alert_threshold = 0.5   # fixed before evaluation; not tuned on labels
+
+[evaluation]
+holdout_fraction = 0.5        # chronological split: last 50% of the timeline is held out
+
+[llm]
+model = "claude-opus-5-5"     # used only to word explanations; detection never depends on it
+max_findings = 8
